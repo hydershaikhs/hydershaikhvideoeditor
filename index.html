@@ -73,13 +73,22 @@
       </nav>
 
       <div class="flex items-center gap-2.5 shrink-0">
-        <button
-          onclick="openCvModal()"
-          class="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-full btn-outline-violet text-xs font-medium text-purple-200"
+        <a
+          href="cv/Hyder_Shaikh_CV.pdf"
+          download="Hyder_Shaikh_CV.pdf"
+          class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white/[0.06] hover:bg-white/[0.12] border border-purple-400/30 hover:border-purple-300/60 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-0.5"
         >
-          <i class="ph ph-file-text text-purple-300"></i>
-          <span>Resume</span>
-        </button>
+          <i class="ph-bold ph-download-simple text-purple-300 text-base"></i>
+          <span>CV</span>
+        </a>
+
+        <a
+          href="#contact"
+          onclick="event.preventDefault(); navigateToSection('contact')"
+          class="hidden sm:inline-flex items-center justify-center px-5 py-2 rounded-xl btn-violet text-sm font-semibold text-white shadow-[0_8px_24px_-4px_rgba(139,92,246,0.65)]"
+        >
+          <span>Let's Talk</span>
+        </a>
 
         <button
           id="mobile-menu-btn"
@@ -101,9 +110,22 @@
       <a href="#experience" class="py-1.5 px-3 rounded-lg hover:bg-white/5 hover:text-purple-300">Experience</a>
       <a href="#projects" class="py-1.5 px-3 rounded-lg hover:bg-white/5 hover:text-purple-300">Projects</a>
       <a href="#contact" class="py-1.5 px-3 rounded-lg hover:bg-white/5 hover:text-purple-300">Contact</a>
-      <button onclick="openCvModal()" class="mt-1 py-2 rounded-xl btn-outline-violet text-xs font-medium text-purple-200">
-        View Resume
-      </button>
+      <div class="grid grid-cols-2 gap-2.5 pt-2 border-t border-white/10">
+        <a
+          href="cv/Hyder_Shaikh_CV.pdf"
+          download="Hyder_Shaikh_CV.pdf"
+          class="py-2 rounded-xl bg-white/[0.06] border border-purple-400/30 text-xs font-semibold text-white flex items-center justify-center gap-1.5"
+        >
+          <i class="ph-bold ph-download-simple text-purple-300"></i>
+          <span>CV</span>
+        </a>
+        <a
+          href="#contact"
+          class="py-2 rounded-xl btn-violet text-xs font-semibold text-white text-center"
+        >
+          Let's Talk
+        </a>
+      </div>
     </div>
   </header>
 
@@ -157,8 +179,9 @@
           <div class="hero-enter-4 flex flex-wrap items-center justify-center lg:justify-start gap-2.5 text-xs">
             <span class="font-mono text-slate-400 mr-1">Toolkit:</span>
             <span class="px-3 py-1.5 rounded-full bg-white/[0.04] border border-white/10 text-purple-200 hover:border-purple-400/50 transition-colors">Premiere Pro &amp; CapCut</span>
+            <span class="px-3 py-1.5 rounded-full bg-white/[0.04] border border-white/10 text-purple-200 hover:border-purple-400/50 transition-colors">After Effects (Basic)</span>
             <span class="px-3 py-1.5 rounded-full bg-white/[0.04] border border-white/10 text-purple-200 hover:border-purple-400/50 transition-colors">Google Flow AI</span>
-            <span class="px-3 py-1.5 rounded-full bg-white/[0.04] border border-white/10 text-purple-200 hover:border-purple-400/50 transition-colors">Claude Code Motion</span>
+            <span class="px-3 py-1.5 rounded-full bg-white/[0.04] border border-white/10 text-purple-200 hover:border-purple-400/50 transition-colors">Claude &amp; Claude Code</span>
           </div>
         </div>
 
@@ -224,8 +247,8 @@
           </p>
           <p class="text-sm text-slate-300 leading-relaxed">
             Skilled in <strong class="text-white">Adobe Premiere Pro</strong> and <strong class="text-white">CapCut</strong>
-            for editing, <strong class="text-purple-300">Google Flow</strong> for AI-generated videos, and
-            <strong class="text-purple-300">Claude Code</strong> for motion graphics — seeking to bring strong visual storytelling to a creative team.
+            for editing, basic <strong class="text-white">Adobe After Effects</strong>, <strong class="text-purple-300">Google Flow</strong> for AI-generated videos, and
+            <strong class="text-purple-300">Claude &amp; Claude Code</strong> for motion graphics — seeking to bring strong visual storytelling to a creative team.
           </p>
 
           <div class="violet-card rounded-2xl p-4 flex items-center gap-3.5">
@@ -286,8 +309,8 @@
               <i class="ph-bold ph-bezier-curve text-lg"></i>
             </div>
             <div>
-              <h4 class="font-bold text-sm text-white">Motion Graphics (Claude Code)</h4>
-              <p class="text-xs text-slate-400 mt-1">Custom animated titles, kinetic callouts, and brand-matched overlays.</p>
+              <h4 class="font-bold text-sm text-white">Motion Graphics (Claude, Claude Code &amp; AE)</h4>
+              <p class="text-xs text-slate-400 mt-1">Custom motion graphics with Claude &amp; Claude Code, plus basic After Effects animations.</p>
             </div>
           </div>
 
@@ -337,15 +360,16 @@
           <ul class="space-y-2 text-sm text-slate-300 mb-4">
             <li class="flex items-start gap-2"><i class="ph-fill ph-check-circle text-purple-400 mt-0.5"></i><span>Edit videos in Adobe Premiere Pro and CapCut, from raw footage to final export.</span></li>
             <li class="flex items-start gap-2"><i class="ph-fill ph-check-circle text-purple-400 mt-0.5"></i><span>Create AI-generated videos using Google Flow.</span></li>
-            <li class="flex items-start gap-2"><i class="ph-fill ph-check-circle text-purple-400 mt-0.5"></i><span>Build motion graphics using Claude Code.</span></li>
+            <li class="flex items-start gap-2"><i class="ph-fill ph-check-circle text-purple-400 mt-0.5"></i><span>Build motion graphics using Claude and Claude Code, and use After Effects for basic animation.</span></li>
             <li class="flex items-start gap-2"><i class="ph-fill ph-check-circle text-purple-400 mt-0.5"></i><span>Work with clients and team members to deliver videos that match the brief and brand style.</span></li>
           </ul>
 
           <div class="flex flex-wrap gap-2 text-[11px] font-mono text-purple-200">
             <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10">Adobe Premiere Pro</span>
             <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10">CapCut</span>
+            <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10">After Effects (Basic)</span>
             <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10">Google Flow</span>
-            <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10">Claude Code</span>
+            <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10">Claude &amp; Claude Code</span>
           </div>
         </article>
 
@@ -520,151 +544,201 @@
       </div>
     </section>
 
-    <!-- CONTACT SECTION (GitHub Link Removed) -->
-    <section id="contact" class="max-w-6xl mx-auto px-6 py-16 md:py-20 reveal-on-scroll">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+    <!-- PREMIUM CONTACT SECTION -->
+    <section id="contact" class="max-w-6xl mx-auto px-6 py-16 md:py-24 reveal-on-scroll relative">
+      <div class="w-[520px] h-[380px] violet-aura absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 -z-10"></div>
 
-        <div class="lg:col-span-5">
-          <span class="text-xs font-mono uppercase tracking-widest text-purple-300">Get In Touch</span>
-          <h2 class="font-extrabold text-3xl sm:text-4xl text-white mt-2 mb-4">
-            Let us work <span class="gradient-text">together</span>
-          </h2>
-          <p class="text-sm text-slate-300 leading-relaxed mb-7">
-            Open to freelance video editing projects, UGC ad production, AI video creation, and creative team roles. Send a message and I will respond promptly.
-          </p>
+      <div class="glass-panel rounded-[2rem] p-7 sm:p-10 lg:p-12 border border-purple-400/25 relative overflow-hidden">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start relative z-10">
 
-          <div class="space-y-3.5 text-sm mb-7">
-            <div class="flex items-center gap-3">
-              <i class="ph ph-envelope-simple text-purple-300 text-lg"></i>
-              <a href="mailto:hydershaikhsahab875@gmail.com" class="text-slate-200 hover:text-purple-300 transition-colors">
-                hydershaikhsahab875@gmail.com
-              </a>
-              <button
-                onclick="copyText('hydershaikhsahab875@gmail.com', 'Email')"
-                class="text-[11px] font-mono text-purple-300 hover:underline ml-1"
-              >
-                Copy
-              </button>
-            </div>
-
-            <div class="flex items-center gap-3">
-              <i class="ph ph-whatsapp-logo text-purple-300 text-lg"></i>
-              <a href="tel:+923266739989" class="text-slate-200 hover:text-purple-300 transition-colors">
-                +92 32 66739989
-              </a>
-              <button
-                onclick="copyText('+92 32 66739989', 'Phone')"
-                class="text-[11px] font-mono text-purple-300 hover:underline ml-1"
-              >
-                Copy
-              </button>
-            </div>
-
-            <div class="text-xs text-slate-400 pt-1">
-              Languages: <strong class="text-slate-200">English, Urdu</strong> • Education: <strong class="text-slate-200">Matric (In Progress)</strong>
-            </div>
-          </div>
-
-          <!-- Social Icons (WhatsApp, LinkedIn, Instagram, Facebook — Smooth Hover) -->
-          <div class="flex items-center gap-3">
-            <a
-              href="https://wa.me/923266739989"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="WhatsApp"
-              class="w-11 h-11 rounded-xl bg-[#1A0B2E] border border-purple-400/25 flex items-center justify-center text-purple-200 social-icon-btn"
-            >
-              <i class="ph-fill ph-whatsapp-logo text-xl"></i>
-            </a>
-            <a
-              href="https://www.linkedin.com/in/hydershaikhofficial"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="LinkedIn"
-              class="w-11 h-11 rounded-xl bg-[#1A0B2E] border border-purple-400/25 flex items-center justify-center text-purple-200 social-icon-btn"
-            >
-              <i class="ph-fill ph-linkedin-logo text-xl"></i>
-            </a>
-            <a
-              href="https://www.instagram.com/hydershaikhofficial"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Instagram"
-              class="w-11 h-11 rounded-xl bg-[#1A0B2E] border border-purple-400/25 flex items-center justify-center text-purple-200 social-icon-btn"
-            >
-              <i class="ph-fill ph-instagram-logo text-xl"></i>
-            </a>
-            <a
-              href="https://www.facebook.com/profile.php?id=61577739728113"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Facebook"
-              class="w-11 h-11 rounded-xl bg-[#1A0B2E] border border-purple-400/25 flex items-center justify-center text-purple-200 social-icon-btn"
-            >
-              <i class="ph-fill ph-facebook-logo text-xl"></i>
-            </a>
-          </div>
-        </div>
-
-        <!-- Direct Brief Form -->
-        <div class="lg:col-span-7">
-          <form onsubmit="handleFormSubmit(event)" class="glass-panel rounded-2xl p-6 sm:p-8 space-y-4">
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <div>
-                <label for="brief-name" class="block text-xs font-mono text-purple-200 mb-1.5">Your Name</label>
-                <input
-                  id="brief-name"
-                  type="text"
-                  required
-                  placeholder="Enter your name"
-                  class="w-full px-4 py-3 rounded-xl bg-[#11071F]/90 border border-white/10 text-sm text-white placeholder-slate-500"
-                />
-              </div>
-
-              <div>
-                <label for="brief-service" class="block text-xs font-mono text-purple-200 mb-1.5">Project Type</label>
-                <select
-                  id="brief-service"
-                  class="w-full px-4 py-3 rounded-xl bg-[#11071F]/90 border border-white/10 text-sm text-white"
-                >
-                  <option value="Video Editing (Premiere Pro / CapCut)">Video Editing (Premiere Pro / CapCut)</option>
-                  <option value="UGC Ads & Short-Form Reels">UGC Ads &amp; Short-Form Reels</option>
-                  <option value="AI Video Creation (Google Flow)">AI Video Creation (Google Flow)</option>
-                  <option value="Motion Graphics (Claude Code)">Motion Graphics (Claude Code)</option>
-                </select>
-              </div>
-            </div>
-
+          <!-- Left Info & Interactive Contact Cards -->
+          <div class="lg:col-span-5 space-y-6">
             <div>
-              <label for="brief-details" class="block text-xs font-mono text-purple-200 mb-1.5">Message</label>
-              <textarea
-                id="brief-details"
-                rows="4"
-                required
-                placeholder="Share your project style, footage length, or goals..."
-                class="w-full px-4 py-3 rounded-xl bg-[#11071F]/90 border border-white/10 text-sm text-white placeholder-slate-500 resize-none"
-              ></textarea>
+              <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-purple-600/20 border border-purple-400/30 text-[11px] font-mono uppercase tracking-widest text-purple-200 mb-3">
+                <span class="w-1.5 h-1.5 rounded-full bg-[#A855F7]"></span>
+                Get In Touch
+              </span>
+              <h2 class="font-extrabold text-3xl sm:text-4xl text-white leading-tight">
+                Let us work <span class="gradient-text">together</span>
+              </h2>
+              <p class="text-sm text-slate-300 leading-relaxed mt-3">
+                Open to freelance video editing projects, UGC ad production, AI video creation, and creative team roles.
+              </p>
             </div>
 
-            <div class="flex flex-col sm:flex-row gap-3">
-              <button
-                type="submit"
-                class="flex-1 btn-violet py-3 px-6 rounded-xl text-sm font-semibold text-white flex items-center justify-center gap-2"
-              >
-                <i class="ph-fill ph-whatsapp-logo text-base"></i>
-                <span>Send on WhatsApp</span>
-              </button>
-              <a
-                href="mailto:hydershaikhsahab875@gmail.com?subject=Video%20Editing%20Project"
-                class="py-3 px-6 rounded-xl btn-outline-violet text-sm font-medium text-purple-100 flex items-center justify-center gap-2"
-              >
-                <i class="ph ph-envelope-simple text-base"></i>
-                <span>Email Instead</span>
-              </a>
+            <!-- Interactive Contact Cards -->
+            <div class="space-y-3">
+              <div class="violet-card rounded-2xl p-4 flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3.5 min-w-0">
+                  <div class="w-10 h-10 rounded-xl bg-purple-600/25 border border-purple-400/30 flex items-center justify-center text-purple-300 shrink-0 icon-box-smooth">
+                    <i class="ph-fill ph-envelope-simple text-lg"></i>
+                  </div>
+                  <div class="min-w-0">
+                    <span class="text-[10px] font-mono uppercase tracking-wider text-slate-400 block">Email</span>
+                    <a href="mailto:hydershaikhsahab875@gmail.com" class="text-xs sm:text-sm font-medium text-white hover:text-purple-300 transition-colors truncate block">
+                      hydershaikhsahab875@gmail.com
+                    </a>
+                  </div>
+                </div>
+                <button
+                  onclick="copyText('hydershaikhsahab875@gmail.com', 'Email')"
+                  class="px-3 py-1.5 rounded-lg bg-white/[0.06] hover:bg-purple-500/25 border border-white/10 text-[11px] font-mono text-purple-200 shrink-0 transition-colors"
+                >
+                  Copy
+                </button>
+              </div>
+
+              <div class="violet-card rounded-2xl p-4 flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3.5 min-w-0">
+                  <div class="w-10 h-10 rounded-xl bg-purple-600/25 border border-purple-400/30 flex items-center justify-center text-purple-300 shrink-0 icon-box-smooth">
+                    <i class="ph-fill ph-whatsapp-logo text-lg"></i>
+                  </div>
+                  <div class="min-w-0">
+                    <span class="text-[10px] font-mono uppercase tracking-wider text-slate-400 block">WhatsApp / Phone</span>
+                    <a href="tel:+923266739989" class="text-xs sm:text-sm font-medium text-white hover:text-purple-300 transition-colors block">
+                      +92 32 66739989
+                    </a>
+                  </div>
+                </div>
+                <button
+                  onclick="copyText('+92 32 66739989', 'Phone')"
+                  class="px-3 py-1.5 rounded-lg bg-white/[0.06] hover:bg-purple-500/25 border border-white/10 text-[11px] font-mono text-purple-200 shrink-0 transition-colors"
+                >
+                  Copy
+                </button>
+              </div>
             </div>
-          </form>
+
+            <!-- Meta Info + Social Row -->
+            <div class="pt-1 space-y-4">
+              <div class="flex flex-wrap items-center gap-2 text-xs text-slate-300">
+                <span class="px-3 py-1 rounded-full bg-white/[0.04] border border-white/10">English &amp; Urdu</span>
+                <span class="px-3 py-1 rounded-full bg-white/[0.04] border border-white/10">Matric (In Progress)</span>
+                <a
+                  href="cv/Hyder_Shaikh_CV.pdf"
+                  download="Hyder_Shaikh_CV.pdf"
+                  class="px-3 py-1 rounded-full bg-purple-600/20 hover:bg-purple-600/35 border border-purple-400/35 text-purple-200 inline-flex items-center gap-1.5 transition-colors"
+                >
+                  <i class="ph-bold ph-download-simple text-xs"></i>
+                  <span>Download CV</span>
+                </a>
+              </div>
+
+              <div class="flex items-center gap-3">
+                <a
+                  href="https://wa.me/923266739989"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="WhatsApp"
+                  class="w-11 h-11 rounded-xl bg-[#1A0B2E] border border-purple-400/30 flex items-center justify-center text-purple-200 social-icon-btn"
+                >
+                  <i class="ph-fill ph-whatsapp-logo text-xl"></i>
+                </a>
+                <a
+                  href="https://www.linkedin.com/in/hydershaikhofficial"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="LinkedIn"
+                  class="w-11 h-11 rounded-xl bg-[#1A0B2E] border border-purple-400/30 flex items-center justify-center text-purple-200 social-icon-btn"
+                >
+                  <i class="ph-fill ph-linkedin-logo text-xl"></i>
+                </a>
+                <a
+                  href="https://www.instagram.com/hydershaikhofficial"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Instagram"
+                  class="w-11 h-11 rounded-xl bg-[#1A0B2E] border border-purple-400/30 flex items-center justify-center text-purple-200 social-icon-btn"
+                >
+                  <i class="ph-fill ph-instagram-logo text-xl"></i>
+                </a>
+                <a
+                  href="https://www.facebook.com/profile.php?id=61577739728113"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Facebook"
+                  class="w-11 h-11 rounded-xl bg-[#1A0B2E] border border-purple-400/30 flex items-center justify-center text-purple-200 social-icon-btn"
+                >
+                  <i class="ph-fill ph-facebook-logo text-xl"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Premium Brief Form -->
+          <div class="lg:col-span-7">
+            <form onsubmit="handleFormSubmit(event)" class="rounded-2xl bg-[#11071F]/80 border border-purple-400/25 p-6 sm:p-8 space-y-5 shadow-2xl">
+              <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-white/10">
+                <div>
+                  <h3 class="font-bold text-lg text-white">Send a Project Brief</h3>
+                  <p class="text-xs text-slate-400">Select your service and send directly to WhatsApp</p>
+                </div>
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-400/25 text-[11px] font-mono text-emerald-300">
+                  <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                  Replies in 24h
+                </span>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="brief-name" class="block text-xs font-mono text-purple-200 mb-2">Your Name</label>
+                  <input
+                    id="brief-name"
+                    type="text"
+                    required
+                    placeholder="Enter your name"
+                    class="w-full px-4 py-3 rounded-xl bg-[#1A0B2E]/90 border border-white/10 text-sm text-white placeholder-slate-500 transition-all"
+                  />
+                </div>
+
+                <div>
+                  <label for="brief-service" class="block text-xs font-mono text-purple-200 mb-2">Project Type</label>
+                  <div class="relative">
+                    <select
+                      id="brief-service"
+                      class="w-full appearance-none px-4 pr-10 py-3 rounded-xl bg-[#1A0B2E]/90 border border-white/10 text-sm text-white transition-all cursor-pointer"
+                    >
+                      <option value="Video Editing (Premiere / CapCut)">Video Editing (Premiere / CapCut)</option>
+                      <option value="UGC Ads & Short-Form Reels">UGC Ads &amp; Short-Form Reels</option>
+                      <option value="AI Video Creation (Google Flow)">AI Video (Google Flow)</option>
+                      <option value="Motion Graphics (Claude / AE)">Motion Graphics (Claude / AE)</option>
+                    </select>
+                    <i class="ph ph-caret-down text-purple-300 absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <label for="brief-details" class="block text-xs font-mono text-purple-200 mb-2">Project Details</label>
+                <textarea
+                  id="brief-details"
+                  rows="4"
+                  required
+                  placeholder="Share your video style, reference links, duration, or deadline..."
+                  class="w-full px-4 py-3 rounded-xl bg-[#1A0B2E]/90 border border-white/10 text-sm text-white placeholder-slate-500 resize-none transition-all"
+                ></textarea>
+              </div>
+
+              <div class="flex flex-col sm:flex-row gap-3 pt-1">
+                <button
+                  type="submit"
+                  class="flex-1 btn-violet py-3.5 px-6 rounded-xl text-sm font-semibold text-white flex items-center justify-center gap-2 shadow-[0_8px_24px_-4px_rgba(139,92,246,0.55)]"
+                >
+                  <i class="ph-fill ph-whatsapp-logo text-base"></i>
+                  <span>Send on WhatsApp</span>
+                </button>
+                <a
+                  href="mailto:hydershaikhsahab875@gmail.com?subject=Video%20Editing%20Project"
+                  class="py-3.5 px-6 rounded-xl bg-white/[0.06] hover:bg-white/[0.12] border border-purple-400/30 text-sm font-semibold text-white flex items-center justify-center gap-2 transition-all"
+                >
+                  <i class="ph ph-envelope-simple text-base text-purple-300"></i>
+                  <span>Email Instead</span>
+                </a>
+              </div>
+            </form>
+          </div>
+
         </div>
-
       </div>
     </section>
 
@@ -816,12 +890,13 @@
       <div class="flex items-center justify-between px-6 py-4 border-b border-white/10 sticky top-0 bg-[#1A0B2E] z-10">
         <span class="font-bold text-white">Hyder Shaikh — Resume</span>
         <div class="flex items-center gap-2">
-          <button
-            onclick="window.print()"
-            class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/10 text-xs font-mono text-purple-200 flex items-center gap-1.5"
+          <a
+            href="cv/Hyder_Shaikh_CV.pdf"
+            download="Hyder_Shaikh_CV.pdf"
+            class="px-3 py-1.5 rounded-lg btn-violet text-xs font-semibold text-white flex items-center gap-1.5"
           >
-            <i class="ph ph-printer"></i> Print
-          </button>
+            <i class="ph-bold ph-download-simple"></i> Download PDF
+          </a>
           <button
             onclick="closeCvModal()"
             aria-label="Close resume"
@@ -849,13 +924,13 @@
         <div>
           <h4 class="text-xs font-mono uppercase tracking-wider text-purple-300 mb-1.5">Profile</h4>
           <p class="leading-relaxed">
-            Creative Video Editor currently working at MR Visuals, with professional experience editing videos for FR Software Solution and its e-commerce brand Saadgiwear. Hands-on experience in video editing, AI video creation, motion graphics, and social media content. Skilled in Adobe Premiere Pro and CapCut for editing, Google Flow for AI-generated videos, and Claude Code for motion graphics.
+            Creative Video Editor currently working at MR Visuals, with professional experience editing videos for FR Software Solution and its e-commerce brand Saadgiwear. Hands-on experience in video editing, AI video creation, motion graphics, and social media content. Skilled in Adobe Premiere Pro and CapCut for editing, basic Adobe After Effects, Google Flow for AI-generated videos, and Claude and Claude Code for motion graphics.
           </p>
         </div>
 
         <div>
           <h4 class="text-xs font-mono uppercase tracking-wider text-purple-300 mb-1.5">Tools</h4>
-          <p>Adobe Premiere Pro | CapCut | Google Flow (AI videos) | Claude Code (motion graphics)</p>
+          <p>Adobe Premiere Pro | CapCut | After Effects (basic) | Google Flow (AI videos) | Claude / Claude Code (motion graphics)</p>
         </div>
 
         <div>
@@ -863,7 +938,7 @@
           <div class="space-y-3">
             <div>
               <div class="font-semibold text-white">Video Editor — MR Visuals <span class="text-xs font-mono text-purple-300">(Nov 2026 – Present)</span></div>
-              <p class="text-xs text-slate-400">Premiere Pro &amp; CapCut editing, Google Flow AI videos, Claude Code motion graphics, client brief delivery.</p>
+              <p class="text-xs text-slate-400">Premiere Pro &amp; CapCut editing, Google Flow AI videos, Claude &amp; Claude Code motion graphics, basic After Effects animation.</p>
             </div>
             <div>
               <div class="font-semibold text-white">Video Editor — FR Software Solution <span class="text-xs font-mono text-purple-300">(Sep 2026 – Oct 2026)</span></div>
