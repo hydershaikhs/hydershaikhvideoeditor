@@ -1,268 +1,159 @@
 /* ==========================================================================
-   Hyder Shaikh — Video Editor, AI Video & Motion Graphics Portfolio
-   Theme: Dark Cinema Editing Suite (Obsidian #08090D, Crimson #FF2E54, Amber #F59E0B)
+   Hyder Shaikh — Video Editor Portfolio
+   Theme: Midnight Cosmic Violet (Matching Reference Design)
    ========================================================================== */
 
 :root {
-  --bg-obsidian: #08090D;
-  --bg-panel: #101218;
-  --bg-elevated: #161923;
-  --border-subtle: rgba(255, 255, 255, 0.08);
-  --border-accent: rgba(255, 46, 84, 0.35);
-
-  --cinema-crimson: #FF2E54;
-  --cinema-rose: #E11D48;
-  --studio-amber: #F59E0B;
-  --track-cyan: #06B6D4;
-  --track-violet: #8B5CF6;
-  --track-emerald: #10B981;
-
-  --text-primary: #F8FAFC;
-  --text-secondary: #CBD5E1;
-  --text-muted: #94A3B8;
+  --bg-void: #11071F;
+  --bg-nav: rgba(26, 11, 46, 0.88);
+  --violet-accent: #A362FF;
+  --violet-glow: #763CAC;
+  --violet-soft: #C4B5FD;
+  --text-main: #FFFFFF;
+  --text-muted: #CBD5E1;
 }
 
 html {
   scroll-behavior: smooth;
-  background-color: var(--bg-obsidian);
+  background-color: var(--bg-void);
 }
 
 body {
-  background-color: var(--bg-obsidian);
-  color: var(--text-primary);
+  background-color: var(--bg-void);
+  color: var(--text-main);
   font-family: 'Plus Jakarta Sans', sans-serif;
   overflow-x: hidden;
 }
 
 ::selection {
-  background-color: var(--cinema-crimson);
+  background-color: #763CAC;
   color: #FFFFFF;
 }
 
-/* Custom Darkroom Scrollbar */
+/* Custom Scrollbar */
 ::-webkit-scrollbar {
-  width: 8px;
+  width: 7px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #08090D;
+  background: #11071F;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(180deg, #FF2E54, #F59E0B);
+  background: #4F228D;
   border-radius: 9999px;
 }
 
-/* Subtle NLE Grid + Vignette Background */
-.cinema-grid-bg {
-  background-size: 48px 48px;
-  background-image:
-    linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+::-webkit-scrollbar-thumb:hover {
+  background: #763CAC;
 }
 
-/* Subtle Film Grain Overlay */
-.film-grain {
-  background-image: radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 0);
-  background-size: 24px 24px;
-}
-
-/* Keyframes */
-@keyframes floatGentle {
-  0%, 100% {
-    transform: translateY(0px);
-  }
-  50% {
-    transform: translateY(-7px);
-  }
-}
-
-@keyframes pulseGlow {
-  0%, 100% {
-    opacity: 0.4;
-    transform: scale(1);
-  }
-  50% {
-    opacity: 0.7;
-    transform: scale(1.06);
-  }
-}
-
-@keyframes recBlink {
-  0%, 49% {
-    opacity: 1;
-  }
-  50%, 100% {
-    opacity: 0.25;
-  }
-}
-
-@keyframes eqBar {
-  0%, 100% {
-    transform: scaleY(0.3);
-  }
-  50% {
-    transform: scaleY(1);
-  }
-}
-
-.animate-float-gentle {
-  animation: floatGentle 5s ease-in-out infinite;
-}
-
-.animate-pulse-glow {
-  animation: pulseGlow 7s ease-in-out infinite;
-}
-
-.animate-rec {
-  animation: recBlink 1.3s infinite;
-}
-
-/* Cinema Primary Shimmer Button */
-.btn-cinema-primary {
-  background: linear-gradient(110deg, #E11D48 0%, #FF2E54 45%, #F59E0B 52%, #FF2E54 60%, #E11D48 100%);
-  background-size: 220% 100%;
-  transition: all 0.45s cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-.btn-cinema-primary:hover {
-  background-position: 100% 0;
-  box-shadow: 0 12px 30px -6px rgba(255, 46, 84, 0.45);
-  transform: translateY(-2px);
-}
-
-/* Studio Panel Card */
-.studio-card {
-  background: linear-gradient(180deg, rgba(22, 25, 35, 0.92) 0%, rgba(13, 15, 22, 0.96) 100%);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.65);
-  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
-              border-color 0.3s ease,
-              box-shadow 0.35s cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-.studio-card:hover {
-  transform: translateY(-5px);
-  border-color: rgba(255, 46, 84, 0.4);
-  box-shadow: 0 22px 45px -12px rgba(255, 46, 84, 0.16), 0 12px 24px -10px rgba(0, 0, 0, 0.8);
-}
-
-/* Viewfinder Corner Brackets */
-.viewfinder-frame {
-  position: relative;
-}
-
-.viewfinder-corner {
-  position: absolute;
-  width: 22px;
-  height: 22px;
+/* Cosmic Radial Violet Aura */
+.violet-aura {
+  background: radial-gradient(
+    50% 50% at 50% 50%,
+    rgba(118, 60, 172, 0.55) 0%,
+    rgba(50, 15, 133, 0.18) 55%,
+    rgba(17, 7, 31, 0) 100%
+  );
   pointer-events: none;
-  z-index: 20;
 }
 
-.viewfinder-corner.tl {
-  top: 12px;
-  left: 12px;
-  border-top: 2px solid rgba(255, 255, 255, 0.65);
-  border-left: 2px solid rgba(255, 255, 255, 0.65);
+/* Signature Gradient Experience Cards */
+.exp-card {
+  background: linear-gradient(112deg, #130428 7%, #251043 36%, #38126D 62%, #261045 86%, #190634 100%);
+  border-top: 2px solid rgba(163, 98, 255, 0.45);
+  border-left: 1px solid rgba(163, 98, 255, 0.16);
+  border-right: 1px solid rgba(163, 98, 255, 0.16);
+  border-bottom: 1px solid rgba(163, 98, 255, 0.12);
+  box-shadow: 0 14px 36px -12px rgba(0, 0, 0, 0.75);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 0.3s ease,
+              box-shadow 0.3s ease;
 }
 
-.viewfinder-corner.tr {
-  top: 12px;
-  right: 12px;
-  border-top: 2px solid rgba(255, 255, 255, 0.65);
-  border-right: 2px solid rgba(255, 255, 255, 0.65);
+.exp-card:hover {
+  transform: translateY(-4px);
+  border-top-color: rgba(196, 181, 253, 0.85);
+  box-shadow: 0 22px 46px -12px rgba(118, 60, 172, 0.42);
 }
 
-.viewfinder-corner.bl {
-  bottom: 12px;
-  left: 12px;
-  border-bottom: 2px solid rgba(255, 255, 255, 0.65);
-  border-left: 2px solid rgba(255, 255, 255, 0.65);
+/* Frosted Glass Featured Card */
+.glass-panel {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.06) 0%, rgba(118, 60, 172, 0.1) 100%);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 20px 50px -15px rgba(0, 0, 0, 0.65);
 }
 
-.viewfinder-corner.br {
-  bottom: 12px;
-  right: 12px;
-  border-bottom: 2px solid rgba(255, 255, 255, 0.65);
-  border-right: 2px solid rgba(255, 255, 255, 0.65);
+/* Primary Violet Button */
+.btn-violet {
+  background: linear-gradient(135deg, #693B93 0%, #8B5CF6 100%);
+  border: 1px solid rgba(196, 181, 253, 0.35);
+  transition: all 0.28s ease;
 }
 
-/* Nav Underline */
-.nav-link {
-  position: relative;
-  transition: color 0.25s ease;
+.btn-violet:hover {
+  box-shadow: 0 10px 28px -6px rgba(139, 92, 246, 0.55);
+  transform: translateY(-1.5px);
 }
 
-.nav-link::after {
-  content: '';
-  position: absolute;
-  bottom: -4px;
-  left: 0;
-  width: 0%;
-  height: 2px;
-  background: linear-gradient(90deg, #FF2E54, #F59E0B);
-  transition: width 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-  border-radius: 99px;
-}
-
-.nav-link:hover::after {
-  width: 100%;
-}
-
-/* Filter Pill */
-.filter-btn {
+/* Secondary Pill Button */
+.btn-outline-violet {
+  background: rgba(44, 18, 80, 0.55);
+  border: 1px solid rgba(163, 98, 255, 0.45);
   transition: all 0.25s ease;
 }
 
-.filter-btn.active {
-  background: linear-gradient(135deg, #FF2E54 0%, #E11D48 100%);
-  color: #FFFFFF !important;
-  border-color: transparent !important;
-  box-shadow: 0 6px 20px -4px rgba(255, 46, 84, 0.45);
+.btn-outline-violet:hover {
+  background: rgba(105, 59, 147, 0.5);
+  border-color: rgba(196, 181, 253, 0.8);
 }
 
-/* Timeline Track Highlight */
-.nle-clip {
-  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+/* Tool Icon Tile */
+.tool-tile {
+  background: #251C31;
+  border: 1px solid rgba(163, 98, 255, 0.22);
+  box-shadow: 0 10px 25px -10px rgba(0, 0, 0, 0.7);
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
 }
 
-.nle-clip:hover,
-.nle-clip.active-clip {
-  transform: translateY(-1px);
-  filter: brightness(1.15);
-  box-shadow: 0 0 0 1.5px rgba(255, 255, 255, 0.55), 0 8px 20px -6px rgba(0, 0, 0, 0.7);
+.tool-tile:hover {
+  transform: translateY(-3px);
+  border-color: rgba(196, 181, 253, 0.65);
+  box-shadow: 0 14px 30px -8px rgba(139, 92, 246, 0.35);
 }
 
-/* Custom Cursor (Desktop) */
-.custom-cursor {
-  pointer-events: none;
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 22px;
-  height: 22px;
+/* Orbital Rings */
+.orbit-ring {
+  border: 1px solid rgba(163, 98, 255, 0.22);
   border-radius: 50%;
-  border: 1.5px solid rgba(255, 46, 84, 0.7);
-  background-color: rgba(255, 46, 84, 0.08);
-  transform: translate(-50%, -50%);
-  transition: width 0.2s ease, height 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
-  z-index: 9999;
 }
 
-.custom-cursor.hovered {
-  width: 40px;
-  height: 40px;
-  border-color: #F59E0B;
-  background-color: rgba(245, 158, 11, 0.14);
+/* Highlight Oval Circle (from Reference Hero) */
+.word-oval {
+  position: relative;
+  display: inline-block;
+  color: #A362FF;
+}
+
+.word-oval::after {
+  content: '';
+  position: absolute;
+  inset: -4px -10px;
+  border: 1.5px solid rgba(255, 255, 255, 0.65);
+  border-radius: 9999px;
+  transform: rotate(-3deg);
+  pointer-events: none;
 }
 
 /* Scroll Reveal */
 .reveal-on-scroll {
   opacity: 0;
-  transform: translateY(22px);
-  transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1),
-              transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+  transform: translateY(18px);
+  transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .reveal-on-scroll.revealed {
@@ -270,32 +161,18 @@ body {
   transform: translateY(0);
 }
 
-/* Form Focus */
 input:focus, textarea:focus, select:focus {
   outline: none;
-  border-color: #FF2E54 !important;
-  box-shadow: 0 0 0 3px rgba(255, 46, 84, 0.18) !important;
+  border-color: #A362FF !important;
+  box-shadow: 0 0 0 3px rgba(163, 98, 255, 0.2) !important;
 }
 
-/* Modal Canvas Audio Visualizer Bars */
-.eq-bar {
-  transform-origin: bottom;
-  animation: eqBar 0.9s ease-in-out infinite;
-}
-
-@media (max-width: 768px) {
-  .custom-cursor {
-    display: none !important;
-  }
-}
-
-/* Print-friendly CV Mode */
 @media print {
   body {
     background: #FFFFFF !important;
     color: #0F172A !important;
   }
-  header, footer, #custom-cursor, #toast, #project-modal, #cv-modal, .no-print {
+  header, footer, #toast, #exp-modal, #cv-modal {
     display: none !important;
   }
 }
