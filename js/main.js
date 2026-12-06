@@ -140,8 +140,8 @@ const caseStudiesData = {
     objective: 'High-Retention Visual Content',
     timeline: 'Commercial Production',
     model: 'Commercial Video Production',
-    scope: 'Premiere Pro, CapCut & AI Engines',
-    tools: ['Adobe Premiere Pro', 'CapCut', 'AI Video Tools', 'Sound Design'],
+    scope: 'Premiere Pro, CapCut, After Effects & AI',
+    tools: ['Adobe Premiere Pro', 'CapCut', 'After Effects (Basic)', 'Google Flow', 'Claude & Claude Code'],
     videoSectionTitle: 'Video Editing & AI Productions',
     videoSectionSubtitle:
       'Explore real video edits and AI visual creations playing with live transitions and audio design.',
@@ -170,7 +170,7 @@ const caseStudiesData = {
       },
       {
         title: 'AI Video & Motion Graphics',
-        desc: 'Leveraging AI video engines and Claude Code to generate surreal visual sequences and dynamic motion graphics.'
+        desc: 'Leveraging Google Flow, Claude, Claude Code, and After Effects for AI visual sequences and motion graphics.'
       }
     ],
     videos: [
