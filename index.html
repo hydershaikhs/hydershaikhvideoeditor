@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hyder Shaikh — Video Editor</title>
+  <title>Hyder Shaikh | Video Editor &amp; AI Video Creator</title>
   <meta
     name="description"
-    content="Portfolio of Hyder Shaikh — Creative Video Editor at MR Visuals specializing in Adobe Premiere Pro, CapCut, Google Flow AI video creation, and Claude Code motion graphics."
+    content="Portfolio of Hyder Shaikh — Creative Video Editor at MR Visuals specializing in Adobe Premiere Pro, CapCut, Google Flow AI video creation, Claude Code motion graphics, and UGC ads."
   />
 
   <link rel="icon" type="image/svg+xml" href="assets/images/logo-icon.svg" />
@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Preahvihear&family=Space+Grotesk:wght@500;600&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
     rel="stylesheet"
   />
 
@@ -32,7 +32,6 @@
           },
           fontFamily: {
             body: ['Plus Jakarta Sans', 'sans-serif'],
-            display: ['Preahvihear', 'Plus Jakarta Sans', 'sans-serif'],
             mono: ['Space Grotesk', 'monospace'],
           },
         },
@@ -47,14 +46,15 @@
 </head>
 <body class="bg-[#11071F] text-white font-body antialiased relative">
 
-  <!-- Top Ambient Cosmic Glow -->
-  <div class="fixed -top-40 left-1/2 -translate-x-1/2 w-[720px] h-[420px] violet-aura -z-10"></div>
+  <!-- Ambient Cosmic Violet Glows -->
+  <div class="fixed -top-40 left-1/2 -translate-x-1/2 w-[780px] h-[440px] violet-aura -z-10"></div>
+  <div class="fixed bottom-0 -right-32 w-[480px] h-[480px] violet-aura -z-10 opacity-70"></div>
 
   <!-- =========================================================
-       PILL NAVIGATION HEADER
+       PILL NAVIGATION HEADER (Home, About, Experience, Projects, Contact)
        ========================================================= -->
   <header class="sticky top-0 z-50 pt-3 pb-2 px-4 sm:px-6 bg-gradient-to-b from-[#11071F] via-[#11071F]/85 to-transparent backdrop-blur-sm">
-    <div class="max-w-5xl mx-auto flex items-center justify-between gap-4">
+    <div class="max-w-6xl mx-auto flex items-center justify-between gap-4">
       <!-- Transparent HS Monogram -->
       <a href="#home" class="flex items-center gap-2.5 group shrink-0">
         <img src="assets/images/logo-icon.svg" alt="HS Logo" class="h-9 w-auto object-contain group-hover:scale-105 transition-transform" />
@@ -63,7 +63,7 @@
         </span>
       </a>
 
-      <!-- Centered Pill Nav Bar (Home, About, Experience, Projects, Contact) -->
+      <!-- Centered Pill Nav -->
       <nav class="hidden md:flex items-center gap-1 p-1.5 rounded-full pill-nav-shell text-sm font-medium">
         <a href="#home" class="pill-nav-link active px-5 py-2">Home</a>
         <a href="#about" class="pill-nav-link px-5 py-2">About</a>
@@ -77,6 +77,7 @@
           onclick="openCvModal()"
           class="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-full btn-outline-violet text-xs font-medium text-purple-200"
         >
+          <i class="ph ph-file-text text-purple-300"></i>
           <span>Resume</span>
         </button>
 
@@ -107,393 +108,575 @@
   </header>
 
   <!-- =========================================================
-       HERO SECTION (Portrait + Editorial Intro)
+       HOME / HERO SECTION
        ========================================================= -->
-  <section id="home" class="max-w-5xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-24">
-    <div class="grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-12 items-center">
+  <section id="home" class="max-w-6xl mx-auto px-6 pt-12 pb-16 md:pt-20 md:pb-20">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
 
-      <!-- Portrait with Radial Violet Glow -->
-      <div class="md:col-span-5 flex justify-center relative">
-        <div class="w-72 h-72 sm:w-80 sm:h-80 violet-aura absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 -z-10"></div>
-        <div class="relative w-60 h-72 sm:w-64 sm:h-80 rounded-3xl overflow-hidden border border-purple-400/25 shadow-2xl shadow-purple-950/60 bg-[#1A0B2E]">
-          <img
-            src="assets/images/hyder-shaikh.jpg"
-            alt="Hyder Shaikh — Video Editor"
-            class="w-full h-full object-cover object-top"
-          />
-          <div class="absolute inset-0 bg-gradient-to-t from-[#11071F]/70 via-transparent to-transparent"></div>
-        </div>
-      </div>
+      <!-- Left Content -->
+      <div class="lg:col-span-7 text-center lg:text-left">
+        <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-purple-600/15 border border-purple-400/30 text-xs font-mono text-purple-200 mb-6">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          Video Editor @ MR Visuals • Open for Creative Roles
+        </span>
 
-      <!-- Intro Copy -->
-      <div class="md:col-span-7 text-center md:text-left">
-        <p class="text-sm text-slate-300 mb-3">
-          Hello! I Am <span class="text-[#A362FF] font-semibold">Hyder Shaikh</span>
-        </p>
-
-        <h1 class="font-display text-3xl sm:text-4xl lg:text-[42px] leading-[1.24] text-white mb-5">
-          A Video Editor who<br />
-          turns raw clips into<br />
-          visual <span class="word-oval">stories</span>...
+        <h1 class="font-extrabold text-4xl sm:text-5xl lg:text-[56px] leading-[1.09] tracking-tight text-white mb-6">
+          Crafting <span class="gradient-text">High-Retention</span><br class="hidden sm:inline" />
+          Video Edits, AI Visuals<br class="hidden sm:inline" />
+          &amp; Motion Graphics.
         </h1>
 
-        <p class="text-sm sm:text-base text-slate-300 leading-relaxed mb-7 max-w-xl mx-auto md:mx-0">
-          Currently working as a <span class="text-white font-medium">Video Editor</span> at
-          <span class="text-purple-300 font-medium">MR Visuals</span>, with experience editing for
-          <span class="text-white font-medium">FR Software Solution</span> and its e-commerce brand
-          <span class="text-white font-medium">Saadgiwear</span>.
+        <p class="text-base sm:text-lg text-slate-300 leading-relaxed mb-8 max-w-2xl mx-auto lg:mx-0">
+          I'm <strong class="text-white">Hyder Shaikh</strong>, a creative Video Editor currently working at
+          <strong class="text-purple-300">MR Visuals</strong>, with professional experience editing for
+          <strong class="text-white">FR Software Solution</strong> and its e-commerce brand
+          <strong class="text-white">Saadgiwear</strong>.
         </p>
 
-        <div class="flex flex-wrap items-center justify-center md:justify-start gap-3.5">
+        <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 mb-8">
           <a
             href="#projects"
-            class="btn-violet px-6 py-2.5 rounded-full text-sm font-semibold text-white inline-flex items-center gap-2"
+            class="btn-violet px-7 py-3 rounded-full text-sm font-semibold text-white inline-flex items-center gap-2"
           >
-            <span>View Projects</span>
-            <i class="ph ph-arrow-right text-sm"></i>
+            <span>View Projects &amp; Videos</span>
+            <i class="ph ph-arrow-right text-base"></i>
           </a>
           <a
-            href="https://wa.me/923266739989"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="btn-outline-violet px-6 py-2.5 rounded-full text-sm font-medium text-purple-100 inline-flex items-center gap-2"
+            href="#contact"
+            class="btn-outline-violet px-7 py-3 rounded-full text-sm font-medium text-purple-100 inline-flex items-center gap-2"
           >
-            <i class="ph-fill ph-whatsapp-logo text-base text-purple-300"></i>
-            <span>WhatsApp</span>
+            <span>Let's Work Together</span>
           </a>
         </div>
+
+        <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2.5 text-xs">
+          <span class="font-mono text-slate-400 mr-1">Toolkit:</span>
+          <span class="px-3 py-1.5 rounded-full bg-white/[0.04] border border-white/10 text-purple-200">Premiere Pro &amp; CapCut</span>
+          <span class="px-3 py-1.5 rounded-full bg-white/[0.04] border border-white/10 text-purple-200">Google Flow AI</span>
+          <span class="px-3 py-1.5 rounded-full bg-white/[0.04] border border-white/10 text-purple-200">Claude Code Motion</span>
+        </div>
+      </div>
+
+      <!-- Right Portrait Visual with Floating Badges -->
+      <div class="lg:col-span-5 flex justify-center relative">
+        <div class="w-80 h-80 sm:w-96 sm:h-96 violet-aura absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 -z-10"></div>
+
+        <div class="relative w-64 sm:w-72">
+          <div class="rounded-[2rem] overflow-hidden border-2 border-purple-400/35 shadow-2xl shadow-purple-950/70 bg-[#1A0B2E] aspect-[4/5]">
+            <img
+              src="assets/images/hyder-shaikh.jpg"
+              alt="Hyder Shaikh — Video Editor"
+              class="w-full h-full object-cover object-top"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#11071F]/75 via-transparent to-transparent"></div>
+          </div>
+
+          <!-- Floating Role Badges -->
+          <div class="hero-float-badge px-3.5 py-2 rounded-xl flex items-center gap-2 text-xs font-medium text-white absolute -left-4 sm:-left-8 top-8">
+            <i class="ph-fill ph-film-strip text-purple-300 text-base"></i>
+            <span>Premiere Pro &amp; CapCut</span>
+          </div>
+
+          <div class="hero-float-badge px-3.5 py-2 rounded-xl flex items-center gap-2 text-xs font-medium text-white absolute -right-4 sm:-right-8 top-1/2" style="animation-delay: 1.2s;">
+            <i class="ph-fill ph-sparkle text-purple-300 text-base"></i>
+            <span>Google Flow AI</span>
+          </div>
+
+          <div class="hero-float-badge px-3.5 py-2 rounded-xl flex items-center gap-2 text-xs font-medium text-white absolute -left-2 sm:-left-6 bottom-6" style="animation-delay: 2.2s;">
+            <i class="ph-fill ph-bezier-curve text-purple-300 text-base"></i>
+            <span>Motion Graphics</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Quick Highlights Strip -->
+    <div class="mt-14 p-5 sm:p-6 rounded-2xl glass-panel grid grid-cols-2 lg:grid-cols-4 gap-6 reveal-on-scroll">
+      <div>
+        <div class="font-extrabold text-xl text-purple-300">MR Visuals</div>
+        <div class="text-xs text-slate-300 mt-1">Video Editor (Present)</div>
+      </div>
+      <div>
+        <div class="font-extrabold text-xl text-white">Saadgiwear</div>
+        <div class="text-xs text-slate-300 mt-1">E-Commerce Reels &amp; AI Videos</div>
+      </div>
+      <div>
+        <div class="font-extrabold text-xl text-white">Premiere + CapCut</div>
+        <div class="text-xs text-slate-300 mt-1">Raw Footage to Final Export</div>
+      </div>
+      <div>
+        <div class="font-extrabold text-xl text-purple-300">8 Live Videos</div>
+        <div class="text-xs text-slate-300 mt-1">UGC Ads, AI &amp; Motion Edits</div>
       </div>
     </div>
   </section>
 
   <!-- =========================================================
-       ABOUT & TOOLKIT SECTION
+       ABOUT SECTION (3-Column Stage + Transparent HS Hub)
        ========================================================= -->
-  <section id="about" class="max-w-5xl mx-auto px-6 py-14 relative">
-    <div class="max-w-3xl reveal-on-scroll mb-16">
-      <h2 class="font-display text-2xl sm:text-3xl text-white mb-3">
-        I'm a Video Editor.
+  <section id="about" class="max-w-6xl mx-auto px-6 py-16 md:py-20 relative">
+    <div class="text-center max-w-2xl mx-auto mb-12 reveal-on-scroll">
+      <span class="inline-block px-3.5 py-1 rounded-full bg-purple-600/15 border border-purple-400/30 text-[11px] font-mono uppercase tracking-widest text-purple-300 mb-3">
+        About Me
+      </span>
+      <h2 class="font-extrabold text-3xl sm:text-4xl text-white">
+        Visual Storytelling Built with <span class="gradient-text">Precision &amp; Flow.</span>
       </h2>
-      <p class="text-sm text-purple-300 mb-4">
-        Currently editing at <span class="text-white font-semibold">MR Visuals</span>
-      </p>
-      <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
-        Hands-on experience in video editing, AI video creation, motion graphics, and social media content.
-        Skilled in <span class="text-white">Adobe Premiere Pro</span> and <span class="text-white">CapCut</span> for editing,
-        <span class="text-purple-300">Google Flow</span> for AI-generated videos, and
-        <span class="text-purple-300">Claude Code</span> for motion graphics — delivering edits that match every brief and brand style.
+      <p class="text-sm sm:text-base text-slate-300 mt-3">
+        Combining traditional video editing craft with generative AI video and coded motion graphics.
       </p>
     </div>
 
-    <div class="text-center reveal-on-scroll relative pt-4">
-      <p class="font-display text-lg sm:text-xl text-slate-200 max-w-xl mx-auto leading-relaxed mb-10">
-        Seeking to bring strong <span class="text-[#A362FF]">editing &amp; visual storytelling</span>
-        skills to a creative team
-      </p>
-
-      <!-- Tool Icons Row -->
-      <div class="flex flex-wrap items-center justify-center gap-3.5 sm:gap-4 mb-12">
-        <div class="tool-tile px-4 py-3 rounded-xl flex items-center gap-2.5" title="Adobe Premiere Pro">
-          <span class="w-7 h-7 rounded-lg bg-purple-600/30 text-purple-200 font-bold text-xs flex items-center justify-center">Pr</span>
-          <span class="text-xs font-medium text-slate-200">Premiere Pro</span>
-        </div>
-
-        <div class="tool-tile px-4 py-3 rounded-xl flex items-center gap-2.5" title="CapCut">
-          <i class="ph-bold ph-scissors text-purple-300 text-lg"></i>
-          <span class="text-xs font-medium text-slate-200">CapCut</span>
-        </div>
-
-        <div class="tool-tile px-4 py-3 rounded-xl flex items-center gap-2.5" title="Google Flow">
-          <i class="ph-bold ph-sparkle text-purple-300 text-lg"></i>
-          <span class="text-xs font-medium text-slate-200">Google Flow</span>
-        </div>
-
-        <div class="tool-tile px-4 py-3 rounded-xl flex items-center gap-2.5" title="Claude Code">
-          <i class="ph-bold ph-bezier-curve text-purple-300 text-lg"></i>
-          <span class="text-xs font-medium text-slate-200">Claude Code</span>
-        </div>
-
-        <div class="tool-tile px-4 py-3 rounded-xl flex items-center gap-2.5" title="Short-Form Content">
-          <i class="ph-bold ph-device-mobile-camera text-purple-300 text-lg"></i>
-          <span class="text-xs font-medium text-slate-200">Reels &amp; Shorts</span>
-        </div>
-      </div>
-
-      <!-- Transparent HS Emblem with Orbital Rings -->
-      <div class="relative w-64 h-36 sm:w-80 sm:h-40 mx-auto flex items-center justify-center mb-12">
-        <div class="w-56 h-24 sm:w-72 sm:h-28 orbit-ring absolute"></div>
-        <div class="w-40 h-20 sm:w-52 sm:h-24 orbit-ring absolute"></div>
-        <div class="w-60 h-40 violet-aura absolute -z-10"></div>
-
-        <img src="assets/images/logo-icon.svg" alt="HS Monogram" class="w-16 h-14 object-contain relative z-10 drop-shadow-[0_0_24px_rgba(168,85,247,0.75)]" />
-      </div>
-
-      <!-- Clean Core Skills Pills -->
-      <div class="flex flex-wrap items-center justify-center gap-2.5 max-w-3xl mx-auto">
-        <span class="px-3.5 py-1.5 rounded-full bg-white/[0.04] border border-white/10 text-xs text-slate-300">
-          Video Editing (Premiere Pro, CapCut)
-        </span>
-        <span class="px-3.5 py-1.5 rounded-full bg-white/[0.04] border border-white/10 text-xs text-slate-300">
-          AI Video Creation (Google Flow)
-        </span>
-        <span class="px-3.5 py-1.5 rounded-full bg-white/[0.04] border border-white/10 text-xs text-slate-300">
-          Motion Graphics (Claude Code)
-        </span>
-        <span class="px-3.5 py-1.5 rounded-full bg-white/[0.04] border border-white/10 text-xs text-slate-300">
-          Reels, TikTok &amp; YouTube Content
-        </span>
-        <span class="px-3.5 py-1.5 rounded-full bg-white/[0.04] border border-white/10 text-xs text-slate-300">
-          Social Media Post Design
-        </span>
-        <span class="px-3.5 py-1.5 rounded-full bg-white/[0.04] border border-white/10 text-xs text-slate-300">
-          Captions, Scripts &amp; Web Content
-        </span>
-      </div>
-    </div>
-  </section>
-
-  <!-- =========================================================
-       WORK EXPERIENCE (2x2 Gradient Cards Matching Reference)
-       ========================================================= -->
-  <section id="experience" class="max-w-5xl mx-auto px-6 py-14 relative">
-    <div class="w-[520px] h-[360px] violet-aura absolute top-10 left-1/2 -translate-x-1/2 -z-10"></div>
-
-    <h2 class="font-display text-2xl sm:text-3xl text-white mb-8 reveal-on-scroll">
-      Work Experience
-    </h2>
-
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-
-      <!-- Card 1: MR Visuals -->
-      <article class="exp-card rounded-2xl p-6 flex items-start gap-4 reveal-on-scroll">
-        <div class="w-14 h-14 rounded-2xl bg-purple-500/15 border border-purple-400/30 flex items-center justify-center shrink-0 text-purple-300 text-2xl">
-          <i class="ph-duotone ph-film-slate"></i>
-        </div>
-        <div class="flex-1 min-w-0">
-          <span class="text-[11px] font-mono text-purple-300 block mb-1">Nov 2026 – Present</span>
-          <h3 class="font-bold text-lg text-white">MR Visuals</h3>
-          <p class="text-xs text-slate-300 leading-relaxed mt-1 mb-4">
-            Video editing in Premiere Pro &amp; CapCut, AI videos with Google Flow, and motion graphics in Claude Code.
-          </p>
-          <button
-            onclick="openExpModal('mr-visuals')"
-            class="btn-outline-violet px-4 py-1.5 rounded-lg text-[11px] font-semibold uppercase tracking-wider text-purple-100"
-          >
-            Learn More
-          </button>
-        </div>
-      </article>
-
-      <!-- Card 2: FR Software Solution -->
-      <article class="exp-card rounded-2xl p-6 flex items-start gap-4 reveal-on-scroll">
-        <div class="w-14 h-14 rounded-2xl bg-purple-500/15 border border-purple-400/30 flex items-center justify-center shrink-0 text-purple-300 text-2xl">
-          <i class="ph-duotone ph-monitor-play"></i>
-        </div>
-        <div class="flex-1 min-w-0">
-          <span class="text-[11px] font-mono text-purple-300 block mb-1">Sep 2026 – Oct 2026</span>
-          <h3 class="font-bold text-lg text-white">FR Software Solution</h3>
-          <p class="text-xs text-slate-300 leading-relaxed mt-1 mb-4">
-            Edited Premiere Pro &amp; Google Flow videos and built monthly video calendars across 5 social platforms.
-          </p>
-          <button
-            onclick="openExpModal('fr-software')"
-            class="btn-outline-violet px-4 py-1.5 rounded-lg text-[11px] font-semibold uppercase tracking-wider text-purple-100"
-          >
-            Learn More
-          </button>
-        </div>
-      </article>
-
-      <!-- Card 3: Saadgiwear -->
-      <article class="exp-card rounded-2xl p-6 flex items-start gap-4 reveal-on-scroll">
-        <div class="w-14 h-14 rounded-2xl bg-purple-500/15 border border-purple-400/30 flex items-center justify-center shrink-0 text-purple-300 text-2xl">
-          <i class="ph-duotone ph-sparkle"></i>
-        </div>
-        <div class="flex-1 min-w-0">
-          <span class="text-[11px] font-mono text-purple-300 block mb-1">Sep 2026 – Oct 2026</span>
-          <h3 class="font-bold text-lg text-white">Saadgiwear (E-Commerce)</h3>
-          <p class="text-xs text-slate-300 leading-relaxed mt-1 mb-4">
-            Produced short-form reels, AI brand videos, and captions for Instagram, TikTok, Facebook &amp; YouTube.
-          </p>
-          <button
-            onclick="openExpModal('saadgiwear')"
-            class="btn-outline-violet px-4 py-1.5 rounded-lg text-[11px] font-semibold uppercase tracking-wider text-purple-100"
-          >
-            Learn More
-          </button>
-        </div>
-      </article>
-
-      <!-- Card 4: Israin Solutions -->
-      <article class="exp-card rounded-2xl p-6 flex items-start gap-4 reveal-on-scroll">
-        <div class="w-14 h-14 rounded-2xl bg-purple-500/15 border border-purple-400/30 flex items-center justify-center shrink-0 text-purple-300 text-2xl">
-          <i class="ph-duotone ph-scissors"></i>
-        </div>
-        <div class="flex-1 min-w-0">
-          <span class="text-[11px] font-mono text-purple-300 block mb-1">Jul 2026 – Aug 2026</span>
-          <h3 class="font-bold text-lg text-white">Israin Solutions</h3>
-          <p class="text-xs text-slate-300 leading-relaxed mt-1 mb-4">
-            Video Editing Intern creating multi-client reels, social media post designs, captions &amp; web blogs.
-          </p>
-          <button
-            onclick="openExpModal('israin-solutions')"
-            class="btn-outline-violet px-4 py-1.5 rounded-lg text-[11px] font-semibold uppercase tracking-wider text-purple-100"
-          >
-            Learn More
-          </button>
-        </div>
-      </article>
-
-    </div>
-  </section>
-
-  <!-- =========================================================
-       FEATURED PROJECTS (Clean Alternating Glass Rows)
-       ========================================================= -->
-  <section id="projects" class="max-w-5xl mx-auto px-6 py-16 space-y-20">
-
-    <!-- Featured Project 1 -->
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center reveal-on-scroll">
-      <div class="lg:col-span-6 relative z-10">
-        <span class="text-xs font-mono text-[#A362FF] tracking-wider uppercase">Featured Role</span>
-        <h3 class="font-bold text-2xl sm:text-3xl text-white mt-1 mb-4">
-          MR Visuals Production
-        </h3>
-        <div class="glass-panel rounded-2xl p-6 text-sm text-slate-200 leading-relaxed">
-          End-to-end video editing in <span class="text-white font-medium">Adobe Premiere Pro</span> and
-          <span class="text-white font-medium">CapCut</span> from raw footage to final export, paired with
-          AI-generated sequences in <span class="text-purple-300">Google Flow</span> and custom motion graphics built with
-          <span class="text-purple-300">Claude Code</span>.
-        </div>
-        <div class="flex flex-wrap gap-3 mt-4 text-xs font-mono text-purple-300">
-          <span>Premiere Pro</span>
-          <span>•</span>
-          <span>CapCut</span>
-          <span>•</span>
-          <span>Google Flow</span>
-          <span>•</span>
-          <span>Claude Code</span>
-        </div>
-      </div>
-
-      <div class="lg:col-span-6">
-        <div class="exp-card rounded-2xl p-6 relative overflow-hidden">
-          <div class="w-48 h-48 violet-aura absolute -top-10 -right-10"></div>
-          <div class="rounded-xl bg-[#0D0519] border border-white/10 p-5 space-y-3">
-            <div class="flex items-center justify-between text-xs font-mono text-slate-400">
-              <span>WORKFLOW PIPELINE</span>
-              <span class="text-purple-300">NOV 2026 – PRESENT</span>
-            </div>
-            <div class="space-y-2 pt-2">
-              <div class="px-3.5 py-2.5 rounded-lg bg-purple-600/20 border border-purple-400/25 text-xs text-slate-200 flex items-center justify-between">
-                <span>1. Raw Footage → Final Export</span>
-                <span class="font-mono text-purple-300">Premiere / CapCut</span>
-              </div>
-              <div class="px-3.5 py-2.5 rounded-lg bg-purple-600/15 border border-purple-400/20 text-xs text-slate-200 flex items-center justify-between">
-                <span>2. AI-Generated Video Clips</span>
-                <span class="font-mono text-purple-300">Google Flow</span>
-              </div>
-              <div class="px-3.5 py-2.5 rounded-lg bg-purple-600/15 border border-purple-400/20 text-xs text-slate-200 flex items-center justify-between">
-                <span>3. Custom Motion Graphics</span>
-                <span class="font-mono text-purple-300">Claude Code</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Featured Project 2 -->
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center reveal-on-scroll">
-      <div class="lg:col-span-6 order-2 lg:order-1">
-        <div class="exp-card rounded-2xl p-6 relative overflow-hidden">
-          <div class="w-48 h-48 violet-aura absolute -bottom-10 -left-10"></div>
-          <div class="rounded-xl bg-[#0D0519] border border-white/10 p-5 space-y-3">
-            <div class="flex items-center justify-between text-xs font-mono text-slate-400">
-              <span>SOCIAL CHANNELS</span>
-              <span class="text-purple-300">SEP – OCT 2026</span>
-            </div>
-            <div class="grid grid-cols-2 gap-2.5 pt-2 text-xs">
-              <div class="p-3 rounded-lg bg-white/[0.03] border border-white/10 text-slate-200">Instagram Reels</div>
-              <div class="p-3 rounded-lg bg-white/[0.03] border border-white/10 text-slate-200">TikTok Videos</div>
-              <div class="p-3 rounded-lg bg-white/[0.03] border border-white/10 text-slate-200">YouTube &amp; Shorts</div>
-              <div class="p-3 rounded-lg bg-white/[0.03] border border-white/10 text-slate-200">Facebook &amp; LinkedIn</div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="lg:col-span-6 order-1 lg:order-2 lg:text-right relative z-10">
-        <span class="text-xs font-mono text-[#A362FF] tracking-wider uppercase">Brand &amp; E-Commerce</span>
-        <h3 class="font-bold text-2xl sm:text-3xl text-white mt-1 mb-4">
-          FR Software &amp; Saadgiwear
-        </h3>
-        <div class="glass-panel rounded-2xl p-6 text-sm text-slate-200 leading-relaxed text-left">
-          Edited brand and e-commerce videos in Adobe Premiere Pro, created AI videos in Google Flow, produced short-form reels across Facebook, Instagram, LinkedIn, TikTok, and YouTube, and built monthly content calendars with captions for both brands.
-        </div>
-        <div class="flex flex-wrap lg:justify-end gap-3 mt-4 text-xs font-mono text-purple-300">
-          <span>Short-Form Reels</span>
-          <span>•</span>
-          <span>AI Videos</span>
-          <span>•</span>
-          <span>Content Calendars</span>
-        </div>
-      </div>
-    </div>
-
-    <!-- Featured Project 3 -->
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center reveal-on-scroll">
-      <div class="lg:col-span-6 relative z-10">
-        <span class="text-xs font-mono text-[#A362FF] tracking-wider uppercase">Agency Experience</span>
-        <h3 class="font-bold text-2xl sm:text-3xl text-white mt-1 mb-4">
-          Israin Solutions
-        </h3>
-        <div class="glass-panel rounded-2xl p-6 text-sm text-slate-200 leading-relaxed">
-          Edited videos and reels for multiple clients following each brand's guidelines, designed social media posts for client pages, and wrote captions and website blogs tailored to client goals.
-        </div>
-        <div class="flex flex-wrap gap-3 mt-4 text-xs font-mono text-purple-300">
-          <span>Client Reels</span>
-          <span>•</span>
-          <span>Post Design</span>
-          <span>•</span>
-          <span>Captions &amp; Blogs</span>
-        </div>
-      </div>
-
-      <div class="lg:col-span-6">
-        <div class="exp-card rounded-2xl p-6 relative overflow-hidden">
-          <div class="rounded-xl bg-[#0D0519] border border-white/10 p-5 space-y-3">
-            <div class="flex items-center justify-between text-xs font-mono text-slate-400">
-              <span>CLIENT DELIVERABLES</span>
-              <span class="text-purple-300">JUL – AUG 2026</span>
-            </div>
-            <div class="space-y-2 pt-2 text-xs text-slate-200">
-              <div class="px-3.5 py-2.5 rounded-lg bg-white/[0.03] border border-white/10">Brand-Aligned Client Videos &amp; Reels</div>
-              <div class="px-3.5 py-2.5 rounded-lg bg-white/[0.03] border border-white/10">Social Media Post Designs</div>
-              <div class="px-3.5 py-2.5 rounded-lg bg-white/[0.03] border border-white/10">Reel Captions &amp; Client Website Blogs</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-  </section>
-
-  <!-- =========================================================
-       CONTACT SECTION (Clean & Direct)
-       ========================================================= -->
-  <section id="contact" class="max-w-5xl mx-auto px-6 py-20 reveal-on-scroll">
-    <div class="grid grid-cols-1 md:grid-cols-12 gap-10 items-start">
-
-      <div class="md:col-span-6">
-        <h2 class="font-display text-2xl sm:text-3xl text-white mb-4">
-          Contact
-        </h2>
-        <p class="text-sm text-slate-300 leading-relaxed mb-7 max-w-md">
-          Looking for a dedicated video editor for reels, AI video creation, or motion graphics? Let's connect and discuss your next project.
+      <!-- Left Bio Column -->
+      <div class="lg:col-span-4 space-y-4">
+        <span class="text-xs font-mono uppercase tracking-widest text-purple-300">Who I Am</span>
+        <h3 class="font-bold text-2xl text-white">Hyder Shaikh</h3>
+        <p class="text-sm text-slate-300 leading-relaxed">
+          Creative Video Editor currently working at <strong class="text-white">MR Visuals</strong>, with professional
+          experience editing videos for <strong class="text-white">FR Software Solution</strong> and its e-commerce
+          brand <strong class="text-white">Saadgiwear</strong>.
+        </p>
+        <p class="text-sm text-slate-300 leading-relaxed">
+          Skilled in <strong class="text-white">Adobe Premiere Pro</strong> and <strong class="text-white">CapCut</strong>
+          for editing, <strong class="text-purple-300">Google Flow</strong> for AI-generated videos, and
+          <strong class="text-purple-300">Claude Code</strong> for motion graphics — seeking to bring strong visual storytelling to a creative team.
         </p>
 
-        <div class="space-y-3 text-sm">
+        <div class="violet-card rounded-2xl p-4 flex items-center gap-3.5">
+          <div class="w-10 h-10 rounded-xl bg-purple-600/25 border border-purple-400/30 flex items-center justify-center text-purple-300 shrink-0">
+            <i class="ph-fill ph-briefcase text-lg"></i>
+          </div>
+          <div>
+            <div class="font-semibold text-sm text-white">Video Editor @ MR Visuals</div>
+            <div class="text-xs text-slate-400">Raw cuts, AI video &amp; motion graphics</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Center Transparent HS Monogram Orbital Hub -->
+      <div class="lg:col-span-4 flex flex-col items-center justify-center py-6">
+        <div class="relative w-64 h-64 flex items-center justify-center">
+          <div class="w-60 h-60 orbit-ring absolute"></div>
+          <div class="w-44 h-44 orbit-ring absolute"></div>
+          <div class="w-56 h-56 violet-aura absolute -z-10"></div>
+
+          <img
+            src="assets/images/logo-icon.svg"
+            alt="HS Transparent Monogram"
+            class="w-28 h-24 object-contain relative z-10 drop-shadow-[0_0_30px_rgba(168,85,247,0.7)]"
+          />
+        </div>
+
+        <div class="mt-2 inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#1A0B2E] border border-purple-400/30 text-xs text-purple-200">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span>English &amp; Urdu • Remote &amp; Onsite</span>
+        </div>
+      </div>
+
+      <!-- Right Capabilities Column -->
+      <div class="lg:col-span-4 space-y-3.5">
+        <div class="violet-card rounded-2xl p-4 flex items-start gap-3.5">
+          <div class="w-10 h-10 rounded-xl bg-purple-600/20 border border-purple-400/25 flex items-center justify-center text-purple-300 shrink-0">
+            <i class="ph-bold ph-film-slate text-lg"></i>
+          </div>
+          <div>
+            <h4 class="font-bold text-sm text-white">Video Editing (Premiere Pro &amp; CapCut)</h4>
+            <p class="text-xs text-slate-400 mt-1">Raw footage to final export with tight pacing, transitions &amp; sound design.</p>
+          </div>
+        </div>
+
+        <div class="violet-card rounded-2xl p-4 flex items-start gap-3.5">
+          <div class="w-10 h-10 rounded-xl bg-purple-600/20 border border-purple-400/25 flex items-center justify-center text-purple-300 shrink-0">
+            <i class="ph-bold ph-sparkle text-lg"></i>
+          </div>
+          <div>
+            <h4 class="font-bold text-sm text-white">AI Video Creation (Google Flow)</h4>
+            <p class="text-xs text-slate-400 mt-1">Generating engaging AI video sequences for commercials and social reels.</p>
+          </div>
+        </div>
+
+        <div class="violet-card rounded-2xl p-4 flex items-start gap-3.5">
+          <div class="w-10 h-10 rounded-xl bg-purple-600/20 border border-purple-400/25 flex items-center justify-center text-purple-300 shrink-0">
+            <i class="ph-bold ph-bezier-curve text-lg"></i>
+          </div>
+          <div>
+            <h4 class="font-bold text-sm text-white">Motion Graphics (Claude Code)</h4>
+            <p class="text-xs text-slate-400 mt-1">Custom animated titles, kinetic callouts, and brand-matched overlays.</p>
+          </div>
+        </div>
+
+        <div class="violet-card rounded-2xl p-4 flex items-start gap-3.5">
+          <div class="w-10 h-10 rounded-xl bg-purple-600/20 border border-purple-400/25 flex items-center justify-center text-purple-300 shrink-0">
+            <i class="ph-bold ph-device-mobile-camera text-lg"></i>
+          </div>
+          <div>
+            <h4 class="font-bold text-sm text-white">Short-Form, Design &amp; Copy</h4>
+            <p class="text-xs text-slate-400 mt-1">Reels, TikTok, YouTube content, social media post design, scripts &amp; captions.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       EXPERIENCE SECTION (Career Timeline)
+       ========================================================= -->
+  <section id="experience" class="max-w-5xl mx-auto px-6 py-16 md:py-20">
+    <div class="text-center max-w-xl mx-auto mb-12 reveal-on-scroll">
+      <span class="inline-block px-3.5 py-1 rounded-full bg-purple-600/15 border border-purple-400/30 text-[11px] font-mono uppercase tracking-widest text-purple-300 mb-3">
+        Career Path
+      </span>
+      <h2 class="font-extrabold text-3xl sm:text-4xl text-white">
+        Work <span class="gradient-text">Experience</span>
+      </h2>
+    </div>
+
+    <div class="relative pl-6 sm:pl-10 space-y-6">
+      <div class="absolute left-2 sm:left-3.5 top-2 bottom-2 w-0.5 exp-timeline-line"></div>
+
+      <!-- 1. MR Visuals -->
+      <article class="violet-card rounded-2xl p-6 relative reveal-on-scroll">
+        <span class="absolute -left-[22px] sm:-left-[31px] top-7 w-4 h-4 rounded-full bg-[#A855F7] border-4 border-[#11071F] shadow-[0_0_16px_#A855F7]"></span>
+
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-2">
+          <h3 class="font-bold text-xl text-white">Video Editor</h3>
+          <span class="px-3 py-1 rounded-full bg-purple-600/20 border border-purple-400/30 text-xs font-mono text-purple-200">
+            NOV 2026 – PRESENT
+          </span>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2.5 text-xs mb-4">
+          <span class="font-semibold text-purple-300">MR Visuals</span>
+          <span class="px-2 py-0.5 rounded bg-emerald-500/15 border border-emerald-400/30 text-emerald-300 font-mono">Present</span>
+        </div>
+
+        <ul class="space-y-2 text-sm text-slate-300 mb-4">
+          <li class="flex items-start gap-2"><i class="ph-fill ph-check-circle text-purple-400 mt-0.5"></i><span>Edit videos in Adobe Premiere Pro and CapCut, from raw footage to final export.</span></li>
+          <li class="flex items-start gap-2"><i class="ph-fill ph-check-circle text-purple-400 mt-0.5"></i><span>Create AI-generated videos using Google Flow.</span></li>
+          <li class="flex items-start gap-2"><i class="ph-fill ph-check-circle text-purple-400 mt-0.5"></i><span>Build motion graphics using Claude Code.</span></li>
+          <li class="flex items-start gap-2"><i class="ph-fill ph-check-circle text-purple-400 mt-0.5"></i><span>Work with clients and team members to deliver videos that match the brief and brand style.</span></li>
+        </ul>
+
+        <div class="flex flex-wrap gap-2 text-[11px] font-mono text-purple-200">
+          <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10">Adobe Premiere Pro</span>
+          <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10">CapCut</span>
+          <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10">Google Flow</span>
+          <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10">Claude Code</span>
+        </div>
+      </article>
+
+      <!-- 2. FR Software Solution -->
+      <article class="violet-card rounded-2xl p-6 relative reveal-on-scroll">
+        <span class="absolute -left-[22px] sm:-left-[31px] top-7 w-4 h-4 rounded-full bg-purple-400 border-4 border-[#11071F]"></span>
+
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-2">
+          <h3 class="font-bold text-xl text-white">Video Editor</h3>
+          <span class="px-3 py-1 rounded-full bg-white/5 border border-white/10 text-xs font-mono text-slate-300">
+            SEP 2026 – OCT 2026
+          </span>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2.5 text-xs mb-4">
+          <span class="font-semibold text-purple-300">FR Software Solution &amp; Saadgiwear</span>
+        </div>
+
+        <ul class="space-y-2 text-sm text-slate-300 mb-4">
+          <li class="flex items-start gap-2"><i class="ph-fill ph-check-circle text-purple-400 mt-0.5"></i><span>Edited videos in Adobe Premiere Pro for FR Software Solution and its e-commerce brand Saadgiwear.</span></li>
+          <li class="flex items-start gap-2"><i class="ph-fill ph-check-circle text-purple-400 mt-0.5"></i><span>Created AI videos using Google Flow and edited short-form content for social media.</span></li>
+          <li class="flex items-start gap-2"><i class="ph-fill ph-check-circle text-purple-400 mt-0.5"></i><span>Produced reels and videos for Facebook, Instagram, LinkedIn, TikTok and YouTube.</span></li>
+          <li class="flex items-start gap-2"><i class="ph-fill ph-check-circle text-purple-400 mt-0.5"></i><span>Wrote captions and built monthly content calendars to plan video content for both brands.</span></li>
+        </ul>
+
+        <div class="flex flex-wrap gap-2 text-[11px] font-mono text-purple-200">
+          <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10">Adobe Premiere Pro</span>
+          <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10">Google Flow</span>
+          <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10">Reels &amp; Shorts</span>
+          <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10">Content Calendars</span>
+        </div>
+      </article>
+
+      <!-- 3. Israin Solutions -->
+      <article class="violet-card rounded-2xl p-6 relative reveal-on-scroll">
+        <span class="absolute -left-[22px] sm:-left-[31px] top-7 w-4 h-4 rounded-full bg-purple-400 border-4 border-[#11071F]"></span>
+
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-2">
+          <h3 class="font-bold text-xl text-white">Video Editing Intern</h3>
+          <span class="px-3 py-1 rounded-full bg-white/5 border border-white/10 text-xs font-mono text-slate-300">
+            JUL 2026 – AUG 2026
+          </span>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2.5 text-xs mb-4">
+          <span class="font-semibold text-purple-300">Israin Solutions</span>
+          <span class="px-2 py-0.5 rounded bg-white/5 border border-white/10 text-slate-300 font-mono">INTERNSHIP</span>
+        </div>
+
+        <ul class="space-y-2 text-sm text-slate-300 mb-4">
+          <li class="flex items-start gap-2"><i class="ph-fill ph-check-circle text-purple-400 mt-0.5"></i><span>Edited videos and reels for multiple clients, following each client's brand guidelines.</span></li>
+          <li class="flex items-start gap-2"><i class="ph-fill ph-check-circle text-purple-400 mt-0.5"></i><span>Created social media post designs for client pages.</span></li>
+          <li class="flex items-start gap-2"><i class="ph-fill ph-check-circle text-purple-400 mt-0.5"></i><span>Wrote captions for reels and social media posts, and blogs for client websites.</span></li>
+          <li class="flex items-start gap-2"><i class="ph-fill ph-check-circle text-purple-400 mt-0.5"></i><span>Collaborated with clients to understand their goals and delivered content to match.</span></li>
+        </ul>
+
+        <div class="flex flex-wrap gap-2 text-[11px] font-mono text-purple-200">
+          <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10">Premiere Pro</span>
+          <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10">CapCut</span>
+          <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10">Social Post Design</span>
+          <span class="px-2.5 py-1 rounded-md bg-white/5 border border-white/10">Captions &amp; Blogs</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       PROJECTS SECTION (2 Featured Case Studies + 8 Real Videos)
+       ========================================================= -->
+  <section id="projects" class="max-w-6xl mx-auto px-6 py-16 md:py-20">
+    <div class="text-center max-w-2xl mx-auto mb-12 reveal-on-scroll">
+      <span class="inline-block px-3.5 py-1 rounded-full bg-purple-600/15 border border-purple-400/30 text-[11px] font-mono uppercase tracking-widest text-purple-300 mb-3">
+        Portfolio &amp; Deliverables
+      </span>
+      <h2 class="font-extrabold text-3xl sm:text-4xl text-white">
+        Featured Video <span class="gradient-text">Projects &amp; Reels</span>
+      </h2>
+      <p class="text-sm sm:text-base text-slate-300 mt-3">
+        Explore my commercial video editing, AI video synthesis, motion graphics, and UGC ad productions — watch every video directly below or open each full case study.
+      </p>
+    </div>
+
+    <!-- Two Exact Featured Case Study Cards (Video Editing + UGC Ads) -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-14 reveal-on-scroll">
+
+      <!-- Project 1: Video Editing & AI Video Production -->
+      <article class="violet-card rounded-3xl p-6 sm:p-7 flex flex-col justify-between">
+        <div>
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+            <div class="w-11 h-11 rounded-xl bg-purple-600/25 border border-purple-400/30 flex items-center justify-center text-purple-300 text-xl">
+              <i class="ph-duotone ph-film-strip"></i>
+            </div>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2.5 py-1 rounded-full bg-white/5 border border-white/10 text-[11px] font-mono text-purple-200">Adobe Premiere Pro</span>
+              <span class="px-2.5 py-1 rounded-full bg-white/5 border border-white/10 text-[11px] font-mono text-purple-200">CapCut</span>
+              <span class="px-2.5 py-1 rounded-full bg-white/5 border border-white/10 text-[11px] font-mono text-purple-200">4 Videos</span>
+            </div>
+          </div>
+
+          <span class="text-[11px] font-mono uppercase tracking-wider text-purple-300">
+            VIDEO EDITING &amp; AI CONTENT CREATION
+          </span>
+          <h3 class="font-bold text-xl sm:text-2xl text-white mt-1.5 mb-3">
+            Video Editing &amp; AI Video Production
+          </h3>
+          <p class="text-sm text-slate-300 leading-relaxed mb-5">
+            I create engaging video content for brands and businesses using professional editing tools and AI-powered video generation. My workflow combines creative storytelling, smooth transitions, sound design, color grading, and AI-generated visuals for social media and digital campaigns.
+          </p>
+        </div>
+
+        <div class="pt-4 border-t border-white/10 flex items-center justify-between gap-3">
+          <span class="text-xs text-slate-400">Video Editor &amp; AI Content Creator</span>
+          <button
+            onclick="openCaseStudy('video-editing-production')"
+            class="btn-violet px-5 py-2 rounded-full text-xs font-semibold text-white inline-flex items-center gap-1.5"
+          >
+            <span>View Case Study &amp; Videos</span>
+            <i class="ph ph-arrow-right"></i>
+          </button>
+        </div>
+      </article>
+
+      <!-- Project 2: AI Videos & UGC Ads — Creative Video Production -->
+      <article class="violet-card rounded-3xl p-6 sm:p-7 flex flex-col justify-between">
+        <div>
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+            <div class="w-11 h-11 rounded-xl bg-purple-600/25 border border-purple-400/30 flex items-center justify-center text-purple-300 text-xl">
+              <i class="ph-duotone ph-sparkle"></i>
+            </div>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2.5 py-1 rounded-full bg-white/5 border border-white/10 text-[11px] font-mono text-purple-200">UGC Ads</span>
+              <span class="px-2.5 py-1 rounded-full bg-white/5 border border-white/10 text-[11px] font-mono text-purple-200">AI Videos</span>
+              <span class="px-2.5 py-1 rounded-full bg-white/5 border border-white/10 text-[11px] font-mono text-purple-200">4 Videos</span>
+            </div>
+          </div>
+
+          <span class="text-[11px] font-mono uppercase tracking-wider text-purple-300">
+            AI VIDEOS &amp; UGC AD PRODUCTION
+          </span>
+          <h3 class="font-bold text-xl sm:text-2xl text-white mt-1.5 mb-3">
+            AI Videos &amp; UGC Ads — Creative Video Production
+          </h3>
+          <p class="text-sm text-slate-300 leading-relaxed mb-5">
+            I produce scroll-stopping User-Generated Content (UGC) direct-response ads and cinematic AI-generated videos. Combining psychological hooks, authentic creator pacing, kinetic captions, and generative AI visual synthesis to drive higher retention and conversions.
+          </p>
+        </div>
+
+        <div class="pt-4 border-t border-white/10 flex items-center justify-between gap-3">
+          <span class="text-xs text-slate-400">AI Video Creator &amp; UGC Ad Editor</span>
+          <button
+            onclick="openCaseStudy('ai-videos-ugc-ads')"
+            class="btn-violet px-5 py-2 rounded-full text-xs font-semibold text-white inline-flex items-center gap-1.5"
+          >
+            <span>View Case Study &amp; Videos</span>
+            <i class="ph ph-arrow-right"></i>
+          </button>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- Playable Video Showcase Grid (All 8 Real Videos) -->
+    <div class="reveal-on-scroll">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+        <div>
+          <h3 class="font-bold text-xl sm:text-2xl text-white">Watch Live Video Productions</h3>
+          <p class="text-xs text-slate-400 mt-1">All 8 edits from Video Editing &amp; UGC Ads projects</p>
+        </div>
+
+        <div class="flex flex-wrap gap-2">
+          <button data-filter="all" class="reel-filter-btn active px-4 py-1.5 rounded-full text-xs font-mono border border-white/10 text-slate-300">
+            All (8)
+          </button>
+          <button data-filter="editing" class="reel-filter-btn px-4 py-1.5 rounded-full text-xs font-mono border border-white/10 text-slate-300">
+            Video Editing &amp; Motion (4)
+          </button>
+          <button data-filter="ugc" class="reel-filter-btn px-4 py-1.5 rounded-full text-xs font-mono border border-white/10 text-slate-300">
+            UGC Ads &amp; AI (4)
+          </button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <!-- Video Editing 1 -->
+        <div data-group="editing" class="reel-video-card glass-panel rounded-2xl overflow-hidden flex flex-col">
+          <div class="bg-black aspect-[9/16] w-full">
+            <video controls preload="metadata" playsinline poster="videos/posters/ve-premiere-1.jpg" class="w-full h-full object-contain">
+              <source src="videos/ve-premiere-1.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div class="p-4">
+            <span class="inline-block px-2 py-0.5 rounded bg-purple-600/25 border border-purple-400/30 text-[10px] font-mono text-purple-200 mb-1.5">PREMIERE PRO 01</span>
+            <h4 class="font-bold text-sm text-white">Premiere Pro Video Edit 01</h4>
+            <p class="text-xs text-slate-400 mt-1">Sound Design, Subtitles &amp; Custom Animations</p>
+          </div>
+        </div>
+
+        <!-- Video Editing 2 -->
+        <div data-group="editing" class="reel-video-card glass-panel rounded-2xl overflow-hidden flex flex-col">
+          <div class="bg-black aspect-[9/16] w-full">
+            <video controls preload="metadata" playsinline poster="videos/posters/ve-premiere-2.jpg" class="w-full h-full object-contain">
+              <source src="videos/ve-premiere-2.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div class="p-4">
+            <span class="inline-block px-2 py-0.5 rounded bg-purple-600/25 border border-purple-400/30 text-[10px] font-mono text-purple-200 mb-1.5">PREMIERE PRO 02</span>
+            <h4 class="font-bold text-sm text-white">Premiere Pro Video Edit 02</h4>
+            <p class="text-xs text-slate-400 mt-1">Sound FX, Kinetic Typography &amp; Motion Pacing</p>
+          </div>
+        </div>
+
+        <!-- Real Estate Commercial -->
+        <div data-group="editing" class="reel-video-card glass-panel rounded-2xl overflow-hidden flex flex-col">
+          <div class="bg-black aspect-[9/16] w-full">
+            <video controls preload="metadata" playsinline poster="videos/posters/real-estate-promo.jpg" class="w-full h-full object-contain">
+              <source src="videos/real-estate-promo.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div class="p-4">
+            <span class="inline-block px-2 py-0.5 rounded bg-purple-600/25 border border-purple-400/30 text-[10px] font-mono text-purple-200 mb-1.5">REAL ESTATE</span>
+            <h4 class="font-bold text-sm text-white">Real Estate Commercial Video</h4>
+            <p class="text-xs text-slate-400 mt-1">Architectural Showcase, Dynamic Cuts &amp; Sound Design</p>
+          </div>
+        </div>
+
+        <!-- Claude Motion Graphics -->
+        <div data-group="editing" class="reel-video-card glass-panel rounded-2xl overflow-hidden flex flex-col">
+          <div class="bg-black aspect-[9/16] w-full">
+            <video controls preload="metadata" playsinline poster="videos/posters/claude-motion-graphics.jpg" class="w-full h-full object-contain">
+              <source src="videos/claude-motion-graphics.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div class="p-4">
+            <span class="inline-block px-2 py-0.5 rounded bg-purple-600/25 border border-purple-400/30 text-[10px] font-mono text-purple-200 mb-1.5">MOTION GRAPHICS</span>
+            <h4 class="font-bold text-sm text-white">Motion Graphics &amp; Visual Editing</h4>
+            <p class="text-xs text-slate-400 mt-1">Dynamic Motion Graphics &amp; Creative Editing With Claude</p>
+          </div>
+        </div>
+
+        <!-- UGC Ad 01 -->
+        <div data-group="ugc" class="reel-video-card glass-panel rounded-2xl overflow-hidden flex flex-col">
+          <div class="bg-black aspect-[9/16] w-full">
+            <video controls preload="metadata" playsinline poster="videos/posters/ugc-ads-video-1.jpg" class="w-full h-full object-contain">
+              <source src="videos/ugc-ads-video-1.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div class="p-4">
+            <span class="inline-block px-2 py-0.5 rounded bg-purple-600/25 border border-purple-400/30 text-[10px] font-mono text-purple-200 mb-1.5">UGC AD 01</span>
+            <h4 class="font-bold text-sm text-white">Direct-Response UGC Ad 01</h4>
+            <p class="text-xs text-slate-400 mt-1">Problem-Agitation &amp; Relatable Hook</p>
+          </div>
+        </div>
+
+        <!-- UGC Ad 02 -->
+        <div data-group="ugc" class="reel-video-card glass-panel rounded-2xl overflow-hidden flex flex-col">
+          <div class="bg-black aspect-[9/16] w-full">
+            <video controls preload="metadata" playsinline poster="videos/posters/ugc-ads-video-2.jpg" class="w-full h-full object-contain">
+              <source src="videos/ugc-ads-video-2.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div class="p-4">
+            <span class="inline-block px-2 py-0.5 rounded bg-purple-600/25 border border-purple-400/30 text-[10px] font-mono text-purple-200 mb-1.5">UGC AD 02</span>
+            <h4 class="font-bold text-sm text-white">Product Showcase UGC 02</h4>
+            <p class="text-xs text-slate-400 mt-1">Benefit-Driven Social Proof</p>
+          </div>
+        </div>
+
+        <!-- AI Video 01 -->
+        <div data-group="ugc" class="reel-video-card glass-panel rounded-2xl overflow-hidden flex flex-col">
+          <div class="bg-black aspect-[9/16] w-full">
+            <video controls preload="metadata" playsinline poster="videos/posters/ai-video-1.jpg" class="w-full h-full object-contain">
+              <source src="videos/ai-video-1.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div class="p-4">
+            <span class="inline-block px-2 py-0.5 rounded bg-purple-600/25 border border-purple-400/30 text-[10px] font-mono text-purple-200 mb-1.5">AI VIDEO 01</span>
+            <h4 class="font-bold text-sm text-white">AI Visual Narrative 01</h4>
+            <p class="text-xs text-slate-400 mt-1">Generative AI Video Synthesis</p>
+          </div>
+        </div>
+
+        <!-- AI Video 02 -->
+        <div data-group="ugc" class="reel-video-card glass-panel rounded-2xl overflow-hidden flex flex-col">
+          <div class="bg-black aspect-[9/16] w-full">
+            <video controls preload="metadata" playsinline poster="videos/posters/ai-video-2.jpg" class="w-full h-full object-contain">
+              <source src="videos/ai-video-2.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div class="p-4">
+            <span class="inline-block px-2 py-0.5 rounded bg-purple-600/25 border border-purple-400/30 text-[10px] font-mono text-purple-200 mb-1.5">AI VIDEO 02</span>
+            <h4 class="font-bold text-sm text-white">AI Motion Concept 02</h4>
+            <p class="text-xs text-slate-400 mt-1">Cinematic AI Motion &amp; Lighting</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       CONTACT SECTION
+       ========================================================= -->
+  <section id="contact" class="max-w-6xl mx-auto px-6 py-16 md:py-20 reveal-on-scroll">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+
+      <div class="lg:col-span-5">
+        <span class="text-xs font-mono uppercase tracking-widest text-purple-300">Get In Touch</span>
+        <h2 class="font-extrabold text-3xl sm:text-4xl text-white mt-2 mb-4">
+          Let us work <span class="gradient-text">together</span>
+        </h2>
+        <p class="text-sm text-slate-300 leading-relaxed mb-7">
+          Open to freelance video editing projects, UGC ad production, AI video creation, and creative team roles. Send a message and I will respond promptly.
+        </p>
+
+        <div class="space-y-3.5 text-sm mb-7">
           <div class="flex items-center gap-3">
             <i class="ph ph-envelope-simple text-purple-300 text-lg"></i>
             <a href="mailto:hydershaikhsahab875@gmail.com" class="text-slate-200 hover:text-purple-300 transition-colors">
@@ -520,87 +703,117 @@
             </button>
           </div>
 
-          <div class="flex items-center gap-3 text-slate-400 text-xs pt-2">
-            <span>Languages: <strong class="text-slate-200">English, Urdu</strong></span>
-            <span>•</span>
-            <span>Education: <strong class="text-slate-200">Matric (In Progress)</strong></span>
+          <div class="text-xs text-slate-400 pt-1">
+            Languages: <strong class="text-slate-200">English, Urdu</strong> • Education: <strong class="text-slate-200">Matric (In Progress)</strong>
           </div>
         </div>
 
-        <div class="flex items-center gap-3 mt-7">
+        <!-- Social Icons -->
+        <div class="flex items-center gap-3">
           <a
             href="https://wa.me/923266739989"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="WhatsApp"
-            class="w-10 h-10 rounded-xl tool-tile flex items-center justify-center text-purple-200"
+            class="w-10 h-10 rounded-xl bg-[#1A0B2E] border border-purple-400/25 hover:border-purple-300 flex items-center justify-center text-purple-200 transition-colors"
           >
             <i class="ph-fill ph-whatsapp-logo text-lg"></i>
           </a>
           <a
-            href="mailto:hydershaikhsahab875@gmail.com"
-            aria-label="Email"
-            class="w-10 h-10 rounded-xl tool-tile flex items-center justify-center text-purple-200"
+            href="https://www.linkedin.com/in/hydershaikhofficial"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn"
+            class="w-10 h-10 rounded-xl bg-[#1A0B2E] border border-purple-400/25 hover:border-purple-300 flex items-center justify-center text-purple-200 transition-colors"
           >
-            <i class="ph-fill ph-envelope-simple text-lg"></i>
+            <i class="ph-fill ph-linkedin-logo text-lg"></i>
+          </a>
+          <a
+            href="https://www.instagram.com/hydershaikhofficial"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram"
+            class="w-10 h-10 rounded-xl bg-[#1A0B2E] border border-purple-400/25 hover:border-purple-300 flex items-center justify-center text-purple-200 transition-colors"
+          >
+            <i class="ph-fill ph-instagram-logo text-lg"></i>
+          </a>
+          <a
+            href="https://www.facebook.com/profile.php?id=61577739728113"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Facebook"
+            class="w-10 h-10 rounded-xl bg-[#1A0B2E] border border-purple-400/25 hover:border-purple-300 flex items-center justify-center text-purple-200 transition-colors"
+          >
+            <i class="ph-fill ph-facebook-logo text-lg"></i>
           </a>
           <a
             href="https://github.com/hydershaikhs"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="GitHub"
-            class="w-10 h-10 rounded-xl tool-tile flex items-center justify-center text-purple-200"
+            class="w-10 h-10 rounded-xl bg-[#1A0B2E] border border-purple-400/25 hover:border-purple-300 flex items-center justify-center text-purple-200 transition-colors"
           >
             <i class="ph-fill ph-github-logo text-lg"></i>
           </a>
         </div>
       </div>
 
-      <!-- Simple Inquiry Form -->
-      <div class="md:col-span-6">
-        <form onsubmit="handleFormSubmit(event)" class="glass-panel rounded-2xl p-6 space-y-4">
-          <div>
-            <label for="brief-name" class="block text-xs font-mono text-purple-200 mb-1.5">Your Name</label>
-            <input
-              id="brief-name"
-              type="text"
-              required
-              placeholder="Enter your name"
-              class="w-full px-4 py-2.5 rounded-xl bg-[#11071F]/90 border border-white/10 text-sm text-white placeholder-slate-500"
-            />
-          </div>
+      <!-- Direct Brief Form -->
+      <div class="lg:col-span-7">
+        <form onsubmit="handleFormSubmit(event)" class="glass-panel rounded-2xl p-6 sm:p-8 space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="brief-name" class="block text-xs font-mono text-purple-200 mb-1.5">Your Name</label>
+              <input
+                id="brief-name"
+                type="text"
+                required
+                placeholder="Enter your name"
+                class="w-full px-4 py-3 rounded-xl bg-[#11071F]/90 border border-white/10 text-sm text-white placeholder-slate-500"
+              />
+            </div>
 
-          <div>
-            <label for="brief-service" class="block text-xs font-mono text-purple-200 mb-1.5">Project Type</label>
-            <select
-              id="brief-service"
-              class="w-full px-4 py-2.5 rounded-xl bg-[#11071F]/90 border border-white/10 text-sm text-white"
-            >
-              <option value="Video Editing (Premiere Pro / CapCut)">Video Editing (Premiere Pro / CapCut)</option>
-              <option value="AI Video Creation (Google Flow)">AI Video Creation (Google Flow)</option>
-              <option value="Motion Graphics (Claude Code)">Motion Graphics (Claude Code)</option>
-              <option value="Short-Form Reels & Social Content">Short-Form Reels &amp; Social Content</option>
-            </select>
+            <div>
+              <label for="brief-service" class="block text-xs font-mono text-purple-200 mb-1.5">Project Type</label>
+              <select
+                id="brief-service"
+                class="w-full px-4 py-3 rounded-xl bg-[#11071F]/90 border border-white/10 text-sm text-white"
+              >
+                <option value="Video Editing (Premiere Pro / CapCut)">Video Editing (Premiere Pro / CapCut)</option>
+                <option value="UGC Ads & Short-Form Reels">UGC Ads &amp; Short-Form Reels</option>
+                <option value="AI Video Creation (Google Flow)">AI Video Creation (Google Flow)</option>
+                <option value="Motion Graphics (Claude Code)">Motion Graphics (Claude Code)</option>
+              </select>
+            </div>
           </div>
 
           <div>
             <label for="brief-details" class="block text-xs font-mono text-purple-200 mb-1.5">Message</label>
             <textarea
               id="brief-details"
-              rows="3"
+              rows="4"
               required
-              placeholder="Tell me briefly about your video..."
-              class="w-full px-4 py-2.5 rounded-xl bg-[#11071F]/90 border border-white/10 text-sm text-white placeholder-slate-500 resize-none"
+              placeholder="Share your project style, footage length, or goals..."
+              class="w-full px-4 py-3 rounded-xl bg-[#11071F]/90 border border-white/10 text-sm text-white placeholder-slate-500 resize-none"
             ></textarea>
           </div>
 
-          <button
-            type="submit"
-            class="w-full btn-violet py-3 rounded-xl text-sm font-semibold text-white flex items-center justify-center gap-2"
-          >
-            <i class="ph-fill ph-whatsapp-logo text-base"></i>
-            <span>Send on WhatsApp</span>
-          </button>
+          <div class="flex flex-col sm:flex-row gap-3">
+            <button
+              type="submit"
+              class="flex-1 btn-violet py-3 px-6 rounded-xl text-sm font-semibold text-white flex items-center justify-center gap-2"
+            >
+              <i class="ph-fill ph-whatsapp-logo text-base"></i>
+              <span>Send on WhatsApp</span>
+            </button>
+            <a
+              href="mailto:hydershaikhsahab875@gmail.com?subject=Video%20Editing%20Project"
+              class="py-3 px-6 rounded-xl btn-outline-violet text-sm font-medium text-purple-100 flex items-center justify-center gap-2"
+            >
+              <i class="ph ph-envelope-simple text-base"></i>
+              <span>Email Instead</span>
+            </a>
+          </div>
         </form>
       </div>
 
@@ -608,38 +821,71 @@
   </section>
 
   <!-- Minimal Footer -->
-  <footer class="border-t border-white/[0.07] py-7 px-6 max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
-    <span>© 2026 Hyder Shaikh — Video Editor</span>
+  <footer class="border-t border-white/[0.08] py-7 px-6 max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
+    <div class="flex items-center gap-2.5">
+      <img src="assets/images/logo-icon.svg" alt="HS" class="h-5 w-auto" />
+      <span>© 2026 Hyder Shaikh. All rights reserved.</span>
+    </div>
     <span class="font-mono text-purple-300">hydershaikhvideoeditor.vercel.app</span>
   </footer>
 
   <!-- =========================================================
-       EXPERIENCE DETAIL MODAL
+       CASE STUDY MODAL (Exact Details + All 4 Videos)
        ========================================================= -->
-  <div id="exp-modal" class="hidden fixed inset-0 z-[100] bg-black/80 backdrop-blur-md flex items-center justify-center p-4">
-    <div class="w-full max-w-lg rounded-2xl bg-[#1A0B2E] border border-purple-400/30 shadow-2xl p-6 space-y-4">
-      <div class="flex items-start justify-between gap-3">
-        <div>
-          <span id="em-period" class="text-xs font-mono text-purple-300"></span>
-          <h3 id="em-title" class="font-bold text-xl text-white mt-0.5"></h3>
-        </div>
+  <div id="case-study-modal" class="hidden fixed inset-0 z-[100] bg-black/85 backdrop-blur-md flex items-center justify-center p-4">
+    <div class="w-full max-w-4xl rounded-3xl bg-[#1A0B2E] border border-purple-400/30 shadow-2xl overflow-hidden max-h-[92vh] overflow-y-auto">
+      <div class="flex items-center justify-between px-6 py-4 border-b border-white/10 sticky top-0 bg-[#1A0B2E] z-20">
+        <span id="cs-category" class="text-xs font-mono uppercase tracking-wider text-purple-300"></span>
         <button
-          onclick="closeExpModal()"
-          aria-label="Close modal"
-          class="w-8 h-8 rounded-full bg-white/5 hover:bg-white/15 flex items-center justify-center text-slate-200"
+          onclick="closeCaseStudy()"
+          aria-label="Close case study"
+          class="w-9 h-9 rounded-full bg-white/5 hover:bg-white/15 flex items-center justify-center text-slate-200"
         >
-          <i class="ph ph-x"></i>
+          <i class="ph ph-x text-lg"></i>
         </button>
       </div>
 
-      <p id="em-summary" class="text-sm text-slate-300 leading-relaxed"></p>
-      <div id="em-tools" class="flex flex-wrap gap-2"></div>
-      <ul id="em-points" class="space-y-2 pt-2 border-t border-white/10"></ul>
+      <div class="p-6 sm:p-8 space-y-7">
+        <div>
+          <h3 id="cs-title" class="font-extrabold text-2xl sm:text-3xl text-white"></h3>
+          <p id="cs-headline" class="text-sm sm:text-base text-purple-200 mt-1"></p>
+          <p id="cs-meta" class="text-xs font-mono text-slate-400 mt-2"></p>
+        </div>
+
+        <div id="cs-stats" class="grid grid-cols-2 sm:grid-cols-4 gap-3"></div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-sm text-slate-300">
+          <div class="p-4 rounded-2xl bg-[#11071F]/70 border border-white/10">
+            <h4 class="font-bold text-white mb-1.5">Overview</h4>
+            <p id="cs-overview" class="leading-relaxed text-xs sm:text-sm"></p>
+          </div>
+          <div class="p-4 rounded-2xl bg-[#11071F]/70 border border-white/10 space-y-3">
+            <div>
+              <h4 class="font-bold text-white mb-1">Challenge</h4>
+              <p id="cs-challenge" class="leading-relaxed text-xs sm:text-sm"></p>
+            </div>
+            <div>
+              <h4 class="font-bold text-white mb-1">Solution</h4>
+              <p id="cs-solution" class="leading-relaxed text-xs sm:text-sm"></p>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-mono uppercase tracking-wider text-purple-300 mb-2.5">Deliverables &amp; Skills</h4>
+          <div id="cs-deliverables" class="flex flex-wrap gap-2"></div>
+        </div>
+
+        <div>
+          <h4 class="font-bold text-lg text-white mb-4">Project Videos</h4>
+          <div id="cs-videos" class="grid grid-cols-1 sm:grid-cols-2 gap-5"></div>
+        </div>
+      </div>
     </div>
   </div>
 
   <!-- =========================================================
-       CLEAN CV / RESUME MODAL
+       RESUME MODAL
        ========================================================= -->
   <div id="cv-modal" class="hidden fixed inset-0 z-[100] bg-black/80 backdrop-blur-md flex items-center justify-center p-4">
     <div class="w-full max-w-2xl rounded-2xl bg-[#1A0B2E] border border-purple-400/30 shadow-2xl overflow-hidden max-h-[90vh] overflow-y-auto">
