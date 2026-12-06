@@ -48,6 +48,45 @@ body {
   background: #763CAC;
 }
 
+/* Pill Navigation Bar (Matching User Reference) */
+.pill-nav-shell {
+  background: rgba(26, 11, 46, 0.78);
+  border: 1px solid rgba(163, 98, 255, 0.24);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.65);
+}
+
+.pill-nav-link {
+  position: relative;
+  color: #CBD5E1;
+  border-radius: 9999px;
+  transition: color 0.25s ease, background-color 0.25s ease;
+}
+
+.pill-nav-link:hover {
+  color: #FFFFFF;
+}
+
+.pill-nav-link.active {
+  background: rgba(163, 98, 255, 0.2);
+  color: #D8B4FE;
+  font-weight: 600;
+}
+
+.pill-nav-link.active::after {
+  content: '';
+  position: absolute;
+  bottom: 5px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 14px;
+  height: 3px;
+  border-radius: 9999px;
+  background: #A855F7;
+  box-shadow: 0 0 10px #A855F7, 0 0 16px rgba(168, 85, 247, 0.75);
+}
+
 /* Cosmic Radial Violet Aura */
 .violet-aura {
   background: radial-gradient(

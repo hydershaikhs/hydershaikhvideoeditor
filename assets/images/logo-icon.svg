@@ -1,19 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 100" fill="none">
   <defs>
-    <linearGradient id="violetGlow" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#C084FC"/>
-      <stop offset="50%" stop-color="#9333EA"/>
-      <stop offset="100%" stop-color="#6D28D9"/>
+    <linearGradient id="hsViolet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E9D5FF"/>
+      <stop offset="45%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
     </linearGradient>
-    <filter id="glowShadow" x="-20%" y="-20%" width="140%" height="140%">
-      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#9333EA" flood-opacity="0.45"/>
+    <filter id="hsGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="0" stdDeviation="4" flood-color="#A855F7" flood-opacity="0.55"/>
     </filter>
   </defs>
 
-  <rect x="8" y="8" width="84" height="84" rx="22" fill="#140926" filter="url(#glowShadow)"/>
-  <rect x="8" y="8" width="84" height="84" rx="22" stroke="url(#violetGlow)" stroke-width="2.5"/>
+  <!-- Crisp White Geometric H -->
+  <path d="M18 18V82" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round"/>
+  <path d="M52 18V82" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round"/>
+  <path d="M18 50H52" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/>
 
-  <path d="M31 33V67" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
-  <path d="M31 50H46" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
-  <polygon points="48,36 73,50 48,64" fill="url(#violetGlow)"/>
+  <!-- Interlocking Glowing Violet S -->
+  <path
+    d="M100 28C100 21 92 17 82 17C71 17 65 22 65 30C65 39 73 43 83 47C93 51 101 56 101 66C101 76 92 83 80 83C70 83 63 79 60 73"
+    stroke="url(#hsViolet)"
+    stroke-width="11"
+    stroke-linecap="round"
+    filter="url(#hsGlow)"
+  />
+
+  <!-- Subtle Video Play Accent -->
+  <polygon points="99,14 111,21 99,28" fill="#C084FC"/>
 </svg>

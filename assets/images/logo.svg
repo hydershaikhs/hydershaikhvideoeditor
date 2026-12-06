@@ -1,21 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 100" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 100" fill="none">
   <defs>
-    <linearGradient id="violetGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#C084FC"/>
-      <stop offset="55%" stop-color="#9333EA"/>
-      <stop offset="100%" stop-color="#6D28D9"/>
+    <linearGradient id="hsViolet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E9D5FF"/>
+      <stop offset="45%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
     </linearGradient>
+    <filter id="hsGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="0" stdDeviation="4" flood-color="#A855F7" flood-opacity="0.55"/>
+    </filter>
   </defs>
 
-  <rect x="16" y="16" width="68" height="68" rx="18" fill="#140926" stroke="url(#violetGrad)" stroke-width="2"/>
-  <path d="M34 36V64" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
-  <path d="M34 50H46" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
-  <polygon points="47,39 68,50 47,61" fill="url(#violetGrad)"/>
+  <!-- Transparent HS Monogram -->
+  <path d="M16 20V80" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/>
+  <path d="M48 20V80" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/>
+  <path d="M16 50H48" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round"/>
+  <path
+    d="M93 29C93 23 85 19 76 19C66 19 60 24 60 31C60 39 68 43 77 47C87 51 94 56 94 65C94 74 86 81 74 81C65 81 59 77 56 71"
+    stroke="url(#hsViolet)"
+    stroke-width="10"
+    stroke-linecap="round"
+    filter="url(#hsGlow)"
+  />
+  <polygon points="92,16 103,22 92,28" fill="#C084FC"/>
 
-  <text x="102" y="49" font-family="'Plus Jakarta Sans', sans-serif" font-size="24" font-weight="800" letter-spacing="1" fill="#FFFFFF">
-    HYDER <tspan fill="url(#violetGrad)">SHAIKH</tspan>
+  <!-- Wordmark -->
+  <text x="122" y="49" font-family="'Plus Jakarta Sans', sans-serif" font-size="24" font-weight="800" letter-spacing="1" fill="#FFFFFF">
+    HYDER <tspan fill="url(#hsViolet)">SHAIKH</tspan>
   </text>
-  <text x="103" y="69" font-family="'Space Grotesk', monospace" font-size="10.5" font-weight="600" letter-spacing="3" fill="#C4B5FD">
+  <text x="123" y="69" font-family="'Space Grotesk', monospace" font-size="10.5" font-weight="600" letter-spacing="3" fill="#C4B5FD">
     VIDEO EDITOR
   </text>
 </svg>

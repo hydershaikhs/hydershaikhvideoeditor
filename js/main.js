@@ -7,7 +7,52 @@
 document.addEventListener('DOMContentLoaded', () => {
   initMobileMenu();
   initScrollReveal();
+  initScrollSpyNav();
 });
+
+function initScrollSpyNav() {
+  const navLinks = document.querySelectorAll('.pill-nav-link');
+  const sectionIds = ['home', 'about', 'experience', 'projects', 'contact'];
+  const sections = sectionIds
+    .map((id) => document.getElementById(id))
+    .filter(Boolean);
+
+  if (!navLinks.length || !sections.length) return;
+
+  const setActive = (id) => {
+    navLinks.forEach((link) => {
+      const target = link.getAttribute('href')?.replace('#', '');
+      link.classList.toggle('active', target === id);
+    });
+  };
+
+  navLinks.forEach((link) => {
+    link.addEventListener('click', () => {
+      const target = link.getAttribute('href')?.replace('#', '');
+      if (target) setActive(target);
+    });
+  });
+
+  const onScroll = () => {
+    const scrollPos = window.scrollY + 180;
+    let current = sectionIds[0];
+
+    for (const sec of sections) {
+      if (scrollPos >= sec.offsetTop) {
+        current = sec.id;
+      }
+    }
+
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 40) {
+      current = 'contact';
+    }
+
+    setActive(current);
+  };
+
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+}
 
 function initMobileMenu() {
   const menuBtn = document.getElementById('mobile-menu-btn');

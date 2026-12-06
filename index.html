@@ -51,36 +51,38 @@
   <div class="fixed -top-40 left-1/2 -translate-x-1/2 w-[720px] h-[420px] violet-aura -z-10"></div>
 
   <!-- =========================================================
-       MINIMAL HEADER
+       PILL NAVIGATION HEADER
        ========================================================= -->
-  <header class="sticky top-0 z-50 bg-[#1A0B2E]/90 backdrop-blur-xl border-b border-white/[0.06]">
-    <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
-      <a href="#home" class="flex items-center gap-2.5 group">
-        <img src="assets/images/logo-icon.svg" alt="Hyder Shaikh" class="w-8 h-8 rounded-lg" />
-        <span class="font-bold text-sm tracking-wide text-white group-hover:text-purple-300 transition-colors">
+  <header class="sticky top-0 z-50 pt-3 pb-2 px-4 sm:px-6 bg-gradient-to-b from-[#11071F] via-[#11071F]/85 to-transparent backdrop-blur-sm">
+    <div class="max-w-5xl mx-auto flex items-center justify-between gap-4">
+      <!-- Transparent HS Monogram -->
+      <a href="#home" class="flex items-center gap-2.5 group shrink-0">
+        <img src="assets/images/logo-icon.svg" alt="HS Logo" class="h-9 w-auto object-contain group-hover:scale-105 transition-transform" />
+        <span class="hidden sm:inline font-bold text-sm tracking-wide text-white group-hover:text-purple-300 transition-colors">
           Hyder Shaikh
         </span>
       </a>
 
-      <nav class="hidden md:flex items-center gap-9 text-sm font-medium text-slate-300">
-        <a href="#home" class="hover:text-white transition-colors">Home</a>
-        <a href="#experience" class="hover:text-white transition-colors">Experience</a>
-        <a href="#tools" class="hover:text-white transition-colors">Tools</a>
-        <a href="#work" class="hover:text-white transition-colors">Projects</a>
-        <a href="#contact" class="hover:text-white transition-colors">Contact</a>
+      <!-- Centered Pill Nav Bar (Home, About, Experience, Projects, Contact) -->
+      <nav class="hidden md:flex items-center gap-1 p-1.5 rounded-full pill-nav-shell text-sm font-medium">
+        <a href="#home" class="pill-nav-link active px-5 py-2">Home</a>
+        <a href="#about" class="pill-nav-link px-5 py-2">About</a>
+        <a href="#experience" class="pill-nav-link px-5 py-2">Experience</a>
+        <a href="#projects" class="pill-nav-link px-5 py-2">Projects</a>
+        <a href="#contact" class="pill-nav-link px-5 py-2">Contact</a>
       </nav>
 
-      <div class="flex items-center gap-3">
+      <div class="flex items-center gap-2.5 shrink-0">
         <button
           onclick="openCvModal()"
-          class="hidden sm:inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full btn-outline-violet text-xs font-medium text-purple-200"
+          class="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-full btn-outline-violet text-xs font-medium text-purple-200"
         >
           <span>Resume</span>
         </button>
 
         <button
           id="mobile-menu-btn"
-          class="md:hidden text-white text-2xl p-1.5"
+          class="md:hidden text-white text-2xl p-1.5 rounded-full pill-nav-shell w-10 h-10 flex items-center justify-center"
           aria-label="Open menu"
         >
           <i class="ph ph-list" id="menu-icon"></i>
@@ -91,13 +93,13 @@
     <!-- Mobile Menu -->
     <div
       id="mobile-menu"
-      class="hidden md:hidden px-6 pb-5 pt-2 bg-[#1A0B2E] border-b border-white/10 flex flex-col gap-3 text-sm text-slate-200"
+      class="hidden md:hidden mt-3 mx-auto max-w-md px-5 py-4 rounded-2xl pill-nav-shell flex flex-col gap-2.5 text-sm text-slate-200"
     >
-      <a href="#home" class="py-1 hover:text-purple-300">Home</a>
-      <a href="#experience" class="py-1 hover:text-purple-300">Experience</a>
-      <a href="#tools" class="py-1 hover:text-purple-300">Tools</a>
-      <a href="#work" class="py-1 hover:text-purple-300">Projects</a>
-      <a href="#contact" class="py-1 hover:text-purple-300">Contact</a>
+      <a href="#home" class="py-1.5 px-3 rounded-lg hover:bg-white/5 hover:text-purple-300">Home</a>
+      <a href="#about" class="py-1.5 px-3 rounded-lg hover:bg-white/5 hover:text-purple-300">About</a>
+      <a href="#experience" class="py-1.5 px-3 rounded-lg hover:bg-white/5 hover:text-purple-300">Experience</a>
+      <a href="#projects" class="py-1.5 px-3 rounded-lg hover:bg-white/5 hover:text-purple-300">Projects</a>
+      <a href="#contact" class="py-1.5 px-3 rounded-lg hover:bg-white/5 hover:text-purple-300">Contact</a>
       <button onclick="openCvModal()" class="mt-1 py-2 rounded-xl btn-outline-violet text-xs font-medium text-purple-200">
         View Resume
       </button>
@@ -144,10 +146,10 @@
 
         <div class="flex flex-wrap items-center justify-center md:justify-start gap-3.5">
           <a
-            href="#work"
+            href="#projects"
             class="btn-violet px-6 py-2.5 rounded-full text-sm font-semibold text-white inline-flex items-center gap-2"
           >
-            <span>Explore Work</span>
+            <span>View Projects</span>
             <i class="ph ph-arrow-right text-sm"></i>
           </a>
           <a
@@ -162,9 +164,13 @@
         </div>
       </div>
     </div>
+  </section>
 
-    <!-- Clean About Summary -->
-    <div class="mt-20 max-w-3xl reveal-on-scroll">
+  <!-- =========================================================
+       ABOUT & TOOLKIT SECTION
+       ========================================================= -->
+  <section id="about" class="max-w-5xl mx-auto px-6 py-14 relative">
+    <div class="max-w-3xl reveal-on-scroll mb-16">
       <h2 class="font-display text-2xl sm:text-3xl text-white mb-3">
         I'm a Video Editor.
       </h2>
@@ -177,6 +183,72 @@
         <span class="text-purple-300">Google Flow</span> for AI-generated videos, and
         <span class="text-purple-300">Claude Code</span> for motion graphics — delivering edits that match every brief and brand style.
       </p>
+    </div>
+
+    <div class="text-center reveal-on-scroll relative pt-4">
+      <p class="font-display text-lg sm:text-xl text-slate-200 max-w-xl mx-auto leading-relaxed mb-10">
+        Seeking to bring strong <span class="text-[#A362FF]">editing &amp; visual storytelling</span>
+        skills to a creative team
+      </p>
+
+      <!-- Tool Icons Row -->
+      <div class="flex flex-wrap items-center justify-center gap-3.5 sm:gap-4 mb-12">
+        <div class="tool-tile px-4 py-3 rounded-xl flex items-center gap-2.5" title="Adobe Premiere Pro">
+          <span class="w-7 h-7 rounded-lg bg-purple-600/30 text-purple-200 font-bold text-xs flex items-center justify-center">Pr</span>
+          <span class="text-xs font-medium text-slate-200">Premiere Pro</span>
+        </div>
+
+        <div class="tool-tile px-4 py-3 rounded-xl flex items-center gap-2.5" title="CapCut">
+          <i class="ph-bold ph-scissors text-purple-300 text-lg"></i>
+          <span class="text-xs font-medium text-slate-200">CapCut</span>
+        </div>
+
+        <div class="tool-tile px-4 py-3 rounded-xl flex items-center gap-2.5" title="Google Flow">
+          <i class="ph-bold ph-sparkle text-purple-300 text-lg"></i>
+          <span class="text-xs font-medium text-slate-200">Google Flow</span>
+        </div>
+
+        <div class="tool-tile px-4 py-3 rounded-xl flex items-center gap-2.5" title="Claude Code">
+          <i class="ph-bold ph-bezier-curve text-purple-300 text-lg"></i>
+          <span class="text-xs font-medium text-slate-200">Claude Code</span>
+        </div>
+
+        <div class="tool-tile px-4 py-3 rounded-xl flex items-center gap-2.5" title="Short-Form Content">
+          <i class="ph-bold ph-device-mobile-camera text-purple-300 text-lg"></i>
+          <span class="text-xs font-medium text-slate-200">Reels &amp; Shorts</span>
+        </div>
+      </div>
+
+      <!-- Transparent HS Emblem with Orbital Rings -->
+      <div class="relative w-64 h-36 sm:w-80 sm:h-40 mx-auto flex items-center justify-center mb-12">
+        <div class="w-56 h-24 sm:w-72 sm:h-28 orbit-ring absolute"></div>
+        <div class="w-40 h-20 sm:w-52 sm:h-24 orbit-ring absolute"></div>
+        <div class="w-60 h-40 violet-aura absolute -z-10"></div>
+
+        <img src="assets/images/logo-icon.svg" alt="HS Monogram" class="w-16 h-14 object-contain relative z-10 drop-shadow-[0_0_24px_rgba(168,85,247,0.75)]" />
+      </div>
+
+      <!-- Clean Core Skills Pills -->
+      <div class="flex flex-wrap items-center justify-center gap-2.5 max-w-3xl mx-auto">
+        <span class="px-3.5 py-1.5 rounded-full bg-white/[0.04] border border-white/10 text-xs text-slate-300">
+          Video Editing (Premiere Pro, CapCut)
+        </span>
+        <span class="px-3.5 py-1.5 rounded-full bg-white/[0.04] border border-white/10 text-xs text-slate-300">
+          AI Video Creation (Google Flow)
+        </span>
+        <span class="px-3.5 py-1.5 rounded-full bg-white/[0.04] border border-white/10 text-xs text-slate-300">
+          Motion Graphics (Claude Code)
+        </span>
+        <span class="px-3.5 py-1.5 rounded-full bg-white/[0.04] border border-white/10 text-xs text-slate-300">
+          Reels, TikTok &amp; YouTube Content
+        </span>
+        <span class="px-3.5 py-1.5 rounded-full bg-white/[0.04] border border-white/10 text-xs text-slate-300">
+          Social Media Post Design
+        </span>
+        <span class="px-3.5 py-1.5 rounded-full bg-white/[0.04] border border-white/10 text-xs text-slate-300">
+          Captions, Scripts &amp; Web Content
+        </span>
+      </div>
     </div>
   </section>
 
@@ -276,80 +348,9 @@
   </section>
 
   <!-- =========================================================
-       TOOLS & SKILLS ORBITAL HUB (Matching Reference Center)
-       ========================================================= -->
-  <section id="tools" class="max-w-5xl mx-auto px-6 py-20 text-center reveal-on-scroll relative">
-    <p class="font-display text-lg sm:text-xl text-slate-200 max-w-xl mx-auto leading-relaxed mb-10">
-      Seeking to bring strong <span class="text-[#A362FF]">editing &amp; visual storytelling</span>
-      skills to a creative team
-    </p>
-
-    <!-- Tool Icons Row -->
-    <div class="flex flex-wrap items-center justify-center gap-3.5 sm:gap-4 mb-12">
-      <div class="tool-tile px-4 py-3 rounded-xl flex items-center gap-2.5" title="Adobe Premiere Pro">
-        <span class="w-7 h-7 rounded-lg bg-purple-600/30 text-purple-200 font-bold text-xs flex items-center justify-center">Pr</span>
-        <span class="text-xs font-medium text-slate-200">Premiere Pro</span>
-      </div>
-
-      <div class="tool-tile px-4 py-3 rounded-xl flex items-center gap-2.5" title="CapCut">
-        <i class="ph-bold ph-scissors text-purple-300 text-lg"></i>
-        <span class="text-xs font-medium text-slate-200">CapCut</span>
-      </div>
-
-      <div class="tool-tile px-4 py-3 rounded-xl flex items-center gap-2.5" title="Google Flow">
-        <i class="ph-bold ph-sparkle text-purple-300 text-lg"></i>
-        <span class="text-xs font-medium text-slate-200">Google Flow</span>
-      </div>
-
-      <div class="tool-tile px-4 py-3 rounded-xl flex items-center gap-2.5" title="Claude Code">
-        <i class="ph-bold ph-bezier-curve text-purple-300 text-lg"></i>
-        <span class="text-xs font-medium text-slate-200">Claude Code</span>
-      </div>
-
-      <div class="tool-tile px-4 py-3 rounded-xl flex items-center gap-2.5" title="Short-Form Content">
-        <i class="ph-bold ph-device-mobile-camera text-purple-300 text-lg"></i>
-        <span class="text-xs font-medium text-slate-200">Reels &amp; Shorts</span>
-      </div>
-    </div>
-
-    <!-- Glowing Central Emblem with Orbital Rings -->
-    <div class="relative w-64 h-36 sm:w-80 sm:h-40 mx-auto flex items-center justify-center mb-12">
-      <div class="w-56 h-24 sm:w-72 sm:h-28 orbit-ring absolute"></div>
-      <div class="w-40 h-20 sm:w-52 sm:h-24 orbit-ring absolute"></div>
-      <div class="w-60 h-40 violet-aura absolute -z-10"></div>
-
-      <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-[#763CAC] to-[#38126D] border border-purple-300/40 shadow-[0_0_40px_rgba(163,98,255,0.55)] flex items-center justify-center relative z-10">
-        <img src="assets/images/logo-icon.svg" alt="HS" class="w-11 h-11" />
-      </div>
-    </div>
-
-    <!-- Clean Core Skills Pills -->
-    <div class="flex flex-wrap items-center justify-center gap-2.5 max-w-3xl mx-auto">
-      <span class="px-3.5 py-1.5 rounded-full bg-white/[0.04] border border-white/10 text-xs text-slate-300">
-        Video Editing (Premiere Pro, CapCut)
-      </span>
-      <span class="px-3.5 py-1.5 rounded-full bg-white/[0.04] border border-white/10 text-xs text-slate-300">
-        AI Video Creation (Google Flow)
-      </span>
-      <span class="px-3.5 py-1.5 rounded-full bg-white/[0.04] border border-white/10 text-xs text-slate-300">
-        Motion Graphics (Claude Code)
-      </span>
-      <span class="px-3.5 py-1.5 rounded-full bg-white/[0.04] border border-white/10 text-xs text-slate-300">
-        Reels, TikTok &amp; YouTube Content
-      </span>
-      <span class="px-3.5 py-1.5 rounded-full bg-white/[0.04] border border-white/10 text-xs text-slate-300">
-        Social Media Post Design
-      </span>
-      <span class="px-3.5 py-1.5 rounded-full bg-white/[0.04] border border-white/10 text-xs text-slate-300">
-        Captions, Scripts &amp; Web Content
-      </span>
-    </div>
-  </section>
-
-  <!-- =========================================================
        FEATURED PROJECTS (Clean Alternating Glass Rows)
        ========================================================= -->
-  <section id="work" class="max-w-5xl mx-auto px-6 py-16 space-y-20">
+  <section id="projects" class="max-w-5xl mx-auto px-6 py-16 space-y-20">
 
     <!-- Featured Project 1 -->
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center reveal-on-scroll">
